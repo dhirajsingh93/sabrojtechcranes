@@ -557,3 +557,216 @@ body.infra-page .infrastructure-panel__visual figcaption {
         background: #181818;
     }
 }
+
+/* =====================================================
+   6. FLOATING WHATSAPP, CALL & BACK-TO-TOP DOCK
+===================================================== */
+
+.fab-dock {
+    position: fixed;
+    right: 22px;
+    bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.fab-btn {
+    position: relative;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, .28);
+    display: grid;
+    place-items: center;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255, 255, 255, .38);
+    transition: transform .25s var(--ease), box-shadow .25s ease, opacity .3s ease, visibility .3s ease, background .25s ease, color .25s ease, border-color .25s ease;
+}
+
+.fab-btn svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.fab-btn:hover {
+    transform: translateY(-3px) scale(1.06);
+}
+
+.fab-btn:focus-visible {
+    outline: 3px solid #fdca40;
+    outline-offset: 3px;
+}
+
+/* Hover label tooltip (desktop only) */
+.fab-btn::before {
+    content: attr(data-label);
+    position: absolute;
+    right: calc(100% + 12px);
+    top: 50%;
+    transform: translateY(-50%) translateX(6px);
+    padding: 7px 13px;
+    border-radius: 999px;
+    background: rgba(16, 16, 16, .88);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, .14);
+    color: #ffffff;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .22s ease, transform .22s var(--ease);
+}
+
+.fab-btn:hover::before {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+}
+
+/* WhatsApp button */
+.fab-btn--wa {
+    background: #25d366;
+    color: #ffffff;
+}
+
+.fab-btn--wa svg {
+    fill: currentColor;
+}
+
+.fab-btn--wa::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    border: 2px solid rgba(37, 211, 102, .55);
+    opacity: 0;
+    animation: fab-pulse 2.4s ease-out infinite;
+    pointer-events: none;
+}
+
+.fab-btn--wa:hover {
+    box-shadow: 0 14px 34px rgba(37, 211, 102, .45), inset 0 1px 0 rgba(255, 255, 255, .45);
+}
+
+@keyframes fab-pulse {
+    0% {
+        transform: scale(.95);
+        opacity: .75;
+    }
+    100% {
+        transform: scale(1.42);
+        opacity: 0;
+    }
+}
+
+/* Call button */
+.fab-btn--call {
+    background: var(--orange);
+    color: #111111;
+    border-color: rgba(255, 255, 255, .45);
+}
+
+.fab-btn--call svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.fab-btn--call:hover {
+    background: var(--orange-red);
+    box-shadow: 0 14px 34px rgba(253, 174, 5, .48), inset 0 1px 0 rgba(255, 255, 255, .45);
+}
+
+/* Scroll-to-Top arrow button */
+.fab-btn--top {
+    background: rgba(18, 18, 18, .82);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    backdrop-filter: blur(14px) saturate(140%);
+    color: var(--orange);
+    border-color: rgba(253, 174, 5, .36);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(14px) scale(.92);
+    pointer-events: none;
+}
+
+.fab-btn--top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+.fab-btn--top.is-visible:hover {
+    background: var(--orange);
+    color: #111111;
+    border-color: var(--orange);
+    transform: translateY(-3px) scale(1.06);
+}
+
+.fab-btn--top svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+@media (hover: none), (max-width: 640px) {
+    .fab-btn::before {
+        display: none;
+    }
+}
+
+/* Keep hero slider arrows clear of the floating contact dock */
+.hero__controls {
+    padding-right: 76px;
+}
+
+@media (max-width: 560px) {
+    .hero__controls {
+        padding-right: 64px;
+    }
+
+    .fab-dock {
+        right: 14px;
+        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+        gap: 10px;
+    }
+
+    .fab-btn {
+        width: 48px;
+        height: 48px;
+    }
+
+    .fab-btn svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .fab-btn--call svg,
+    .fab-btn--top svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fab-btn--wa::after {
+        animation: none;
+        display: none;
+    }
+}
