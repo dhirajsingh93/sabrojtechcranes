@@ -2175,7 +2175,10 @@ article.product-card {
     }
 
     .header-contact-trigger {
-        display: none;
+        display: inline-flex;
+        min-height: 40px;
+        padding: 0 16px;
+        font-size: .74rem;
     }
 
     .nav__inner {

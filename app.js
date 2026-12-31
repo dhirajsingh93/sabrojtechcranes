@@ -1635,13 +1635,13 @@
 
 (() => {
     const data = [
-        { c: "Products", q: "What cranes and lifting equipment does Sebroj Tech manufacture?", l: ["Explore products", "#products"], a: "Sebroj Tech Cranes manufactures overhead EOT cranes (single girder and double girder), industrial electric wire rope hoists, pillar-mounted jib cranes, underslung crane systems, and precision crane wheels, drums, and spare assemblies." },
-        { c: "Customization", q: "Can you design EOT cranes for our factory span and capacity?", l: ["View capabilities", "#infrastructure"], a: "Yes. Every crane is engineered around your facility layout — covering lifting capacity, bay span, lifting height, duty class, speed control, and runway rail requirements. Share your building drawings or load specs to get started." },
-        { c: "Engineering", q: "Which design standards are followed during manufacturing?", l: ["Quality & standards", "#quality"], a: "Industrial overhead cranes are fabricated and inspected following widely recognized crane engineering guidelines including IS 3177 and IS 807, focusing on structural strength, safety margins, and smooth load handling." },
-        { c: "Testing", q: "How are cranes tested before delivery and commissioning?", l: ["See our infrastructure", "#infrastructure"], a: "Components undergo dimensional inspection, weld quality checks, and assembly verification, followed by functional testing and load verification during commissioning at your site." },
-        { c: "Location", q: "Where is Sebroj Tech Cranes located?", l: ["Get in touch", "#contact"], a: "Our registered facility is at Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India — strategically positioned inside the Faridabad industrial belt." },
-        { c: "Registration", q: "Is Sebroj Tech Cranes a registered private limited company?", l: ["Company details", "#quality"], a: "Yes. Sebrojtech Cranes Private Limited is an active registered manufacturer in Haryana (CIN: U29100HR2025PTC134825, GSTIN: 06ABQCS9112D1Z9)." },
-        { c: "Enquiry", q: "How can I request a crane quotation?", a: "Call our business enquiry line at <a href=\"tel:+918047671012\">+91 80476 71012</a> or visit us at Ballabgarh, Faridabad with your required capacity (tonnes), span (meters), lift height, and indoor/outdoor application details." }
+        { c: "Products", q: "What cranes and lifting equipment does Sebroj Tech manufacture?", l: ["Explore products", "products.html"], a: "Sebroj Tech Cranes manufactures overhead EOT cranes (single girder and double girder), industrial electric wire rope hoists, pillar-mounted jib cranes, underslung crane systems, and precision crane wheels, drums, and spare assemblies." },
+        { c: "Customization", q: "Can you design EOT cranes for our factory span and capacity?", l: ["View capabilities", "infrastructure.html"], a: "Yes. Every crane is engineered around your facility layout — covering lifting capacity, bay span, lifting height, duty class, speed control, and runway rail requirements. Share your building drawings or load specs to get started." },
+        { c: "Engineering", q: "Which design standards are followed during manufacturing?", l: ["Quality & standards", "quality.html"], a: "Industrial overhead cranes are fabricated and inspected following widely recognized crane engineering guidelines including IS 3177 and IS 807, focusing on structural strength, safety margins, and smooth load handling." },
+        { c: "Testing", q: "How are cranes tested before delivery and commissioning?", l: ["See our infrastructure", "infrastructure.html"], a: "Components undergo dimensional inspection, weld quality checks, and assembly verification, followed by functional testing and load verification during commissioning at your site." },
+        { c: "Location", q: "Where is Sebroj Tech Cranes located?", l: ["Open contact & map", "contact.html#location"], a: "Our registered facility is at Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India — strategically positioned inside the Faridabad industrial belt." },
+        { c: "Registration", q: "Is Sebroj Tech Cranes a registered private limited company?", l: ["Company details", "quality.html"], a: "Yes. Sebrojtech Cranes Private Limited is an active registered manufacturer in Haryana (CIN: U29100HR2025PTC134825, GSTIN: 06ABQCS9112D1Z9)." },
+        { c: "Enquiry", q: "How can I request a crane quotation?", l: ["Open enquiry form", "contact.html#enquiry"], a: "Use our <a href=\"contact.html#enquiry\">enquiry form</a>, call <a href=\"tel:+918047671012\">+91 80476 71012</a>, or visit us at Ballabgarh, Faridabad with your required capacity (tonnes), span (meters), lift height, and indoor/outdoor application details." }
     ];
 
     const $ = id => document.getElementById(id);
@@ -1764,12 +1764,14 @@
 
     go(0);
 
-    const show = () => { faq.classList.add("is-seen"); setTimeout(restart, 1400); };
+    // Ensure FAQ is immediately seen on hash jump or mobile
+    const show = () => { faq.classList.add("is-seen"); setTimeout(restart, 1200); };
     if ("IntersectionObserver" in window) {
         const io = new IntersectionObserver(es => {
             if (es.some(e => e.isIntersecting)) { show(); io.disconnect(); }
-        }, { threshold: 0.15 });
+        }, { threshold: 0.02 });
         io.observe(faq);
+        setTimeout(() => { if (!faq.classList.contains("is-seen")) show(); }, 900);
     } else show();
 })();
 
