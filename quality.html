@@ -1,0 +1,242 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality &amp; Standards | Sebroj Tech Cranes Pvt. Ltd.</title>
+    <meta name="description"
+        content="Quality checks, safe-working-load testing, IS 3177 & IS 807 design guidelines and verified GST/CIN registrations for Sebrojtech Cranes Private Limited.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="infra-2.css">
+    <link rel="stylesheet" href="infra.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="company.css">
+    <link rel="stylesheet" href="glass.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body class="about-page">
+    <header class="nav" id="nav">
+        <div class="scrim" id="scrim"></div>
+        <div class="nav__inner">
+            <a href="index.html" class="logo" aria-label="Sebroj Tech Cranes Home"><img src="logo.png" alt="Sebroj Tech Cranes Pvt. Ltd."></a>
+            <button class="search-trigger header-search-trigger" id="headerSearchTrigger" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg></button>
+            <button class="header-explore-trigger" id="headerExploreTrigger" type="button" aria-expanded="false" aria-controls="explorePanel">Explore Sebroj</button>
+            <a class="header-contact-trigger" href="contact.html#enquiry">Get a Quote</a>
+            <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu explorePanel"><span></span></button>
+            <ul class="menu" id="menu">
+                <li class="drawer-head"><button class="drawer-close" id="close" type="button" aria-label="Close menu">&times;</button></li>
+                <li><a class="link" href="index.html">Home</a></li>
+                <li><a class="link" href="about.html">About Us</a></li>
+                <li class="has-dd">
+                    <button class="link" type="button" aria-expanded="false" aria-controls="productsDropdown">Products <i class="chev"></i></button>
+                    <ul class="dd" id="productsDropdown">
+                        <li><a href="product-single-girder.html">Single Girder EOT Cranes<small>Compact, efficient overhead lifting</small></a></li>
+                        <li><a href="product-double-girder.html">Double Girder EOT Cranes<small>Heavy-duty industrial bridge cranes</small></a></li>
+                        <li><a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists<small>Precision vertical lifting units</small></a></li>
+                        <li><a href="product-jib-crane.html">Industrial Jib Cranes<small>Pillar-mounted workstation lifting</small></a></li>
+                        <li><a href="product-underslung.html">Underslung Crane Systems<small>Space-saving suspended runway cranes</small></a></li>
+                        <li><a href="product-spares.html">Crane Spares &amp; Assemblies<small>Wheels, drums, hooks &amp; drive kits</small></a></li>
+                    </ul>
+                </li>
+                <li class="has-dd">
+                    <button class="link is-current" type="button" aria-expanded="false" aria-controls="companyDropdown">Company <i class="chev"></i></button>
+                    <ul class="dd" id="companyDropdown">
+                        <li><a href="infrastructure.html">Infrastructure<small>Fabrication, machining &amp; testing</small></a></li>
+                        <li><a href="values.html">Values &amp; Vision<small>Our engineering principles</small></a></li>
+                        <li><a href="quality.html">Quality &amp; Standards<small>Compliance &amp; registrations</small></a></li>
+                    </ul>
+                </li>
+                <li><a class="link" href="gallery.html">Gallery</a></li>
+                <li><a class="link" href="contact.html">Contact</a></li>
+                <li><button class="cta" id="exploreTrigger" type="button">Explore Sebroj</button></li>
+                <li class="search-menu-item"><button class="search-trigger" id="searchTrigger" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg><span class="search-label">Search</span></button></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="mega-panel" id="explorePanel" aria-hidden="true"><div class="mega-inner"><aside class="mega-tabs"><button class="mega-tab active" data-tab="tab-about" type="button">About</button></aside><div class="mega-content"><button class="mega-close" id="exploreClose" type="button" aria-label="Close">&times;</button><div class="mega-tab-content active" id="tab-about"></div></div></div></div>
+
+    <div class="search-panel" id="searchPanel"><div class="search-panel-inner"><div class="search-top"><div class="search-input-wrap"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg><input type="search" id="siteSearch" placeholder="Search quality, IS 3177, testing, GSTIN..." autocomplete="off" aria-label="Search" aria-controls="searchResults"></div><button class="search-close" id="searchClose" type="button" aria-label="Close search">&times;</button></div><div class="search-section"><h3>COMPANY PAGES</h3><div class="popular-links"><a href="about.html"><strong>About Sebroj Tech</strong><span>Company overview &amp; leadership.</span></a><a href="infrastructure.html"><strong>Infrastructure</strong><span>Fabrication, machining &amp; testing.</span></a><a href="values.html"><strong>Values &amp; Vision</strong><span>Core principles &amp; safety focus.</span></a><a href="products.html"><strong>Products Catalog</strong><span>Explore cranes &amp; hoists.</span></a></div></div><div class="search-section search-results-section" id="searchResultsSection" hidden><div class="search-results-heading"><h3>SEARCH RESULTS</h3><span id="searchResultCount" aria-live="polite"></span></div><div class="search-results" id="searchResults" role="list"></div><p class="search-results-empty" id="searchResultsEmpty" hidden>No matching results found.</p></div></div></div>
+
+    <!-- HERO -->
+    <section class="page-hero">
+        <img class="page-hero__img" src="images/infra-testing.jpg" alt="Engineer performing safe working load testing on an overhead crane hook block">
+        <div class="page-hero__shade" aria-hidden="true"></div>
+        <div class="page-hero__inner">
+            <nav class="page-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a><span>/</span>
+                <a href="about.html">Company</a><span>/</span>
+                <span aria-current="page">Quality &amp; Standards</span>
+            </nav>
+            <h1 class="page-hero__title">Inspected At Every<br>Stage Of Build</h1>
+            <p class="page-hero__subtitle">
+                Every crane and hoist assembly follows disciplined structural checks, electrical verification
+                and safe-working-load testing backed by verified corporate registration in Haryana.
+            </p>
+        </div>
+    </section>
+
+    <!-- COMPANY SUBNAV -->
+    <nav class="company-subnav" aria-label="Company sections">
+        <div class="about-wrap company-subnav__inner">
+            <a href="about.html">About Us</a>
+            <a href="infrastructure.html">Infrastructure</a>
+            <a href="values.html">Values &amp; Vision</a>
+            <a href="quality.html" class="is-active" aria-current="page">Quality &amp; Standards</a>
+        </div>
+    </nav>
+
+    <!-- 4 VERIFICATION BADGE CARDS -->
+    <section class="certifications-section" id="standards" aria-labelledby="stdHeading">
+        <div class="certifications-section__inner">
+            <div class="certifications-heading">
+                <div>
+                    <span class="section-kicker">Compliance &amp; verification</span>
+                    <h2 id="stdHeading">Standards &amp; Registrations</h2>
+                    <p>Design guidelines, safety testing practices and verified statutory details of Sebrojtech Cranes Private Limited.</p>
+                </div>
+                <a class="about-section__link" href="tel:+918047671012">Request documentation <span aria-hidden="true">&#8594;</span></a>
+            </div>
+
+            <div class="certifications-grid">
+                <article class="certificate-item">
+                    <div class="certificate-item__image">
+                        <div class="standard-badge">
+                            <div class="standard-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"></path><path d="M9 12l2 2 4-4"></path></svg></div>
+                            <span class="standard-badge__code">IS 3177 / IS 807</span>
+                            <span class="standard-badge__sub">Design Guidelines</span>
+                        </div>
+                    </div>
+                    <strong class="certificate-item__name">Crane Design Standards</strong>
+                    <p>Fabricated around Indian industrial EOT &amp; structural crane design practices</p>
+                </article>
+                <article class="certificate-item">
+                    <div class="certificate-item__image">
+                        <div class="standard-badge">
+                            <div class="standard-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M9 12l2 2 4-4"></path></svg></div>
+                            <span class="standard-badge__code">SWL TEST</span>
+                            <span class="standard-badge__sub">Quality Check</span>
+                        </div>
+                    </div>
+                    <strong class="certificate-item__name">Load &amp; Safety Verification</strong>
+                    <p>Weld checks, alignment verification and safe-working-load testing</p>
+                </article>
+                <article class="certificate-item">
+                    <div class="certificate-item__image">
+                        <div class="standard-badge">
+                            <div class="standard-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg></div>
+                            <span class="standard-badge__code">06ABQCS9112D1Z9</span>
+                            <span class="standard-badge__sub">Haryana GST</span>
+                        </div>
+                    </div>
+                    <strong class="certificate-item__name">GST Registered</strong>
+                    <p>Verified manufacturing registration in Faridabad, Haryana</p>
+                </article>
+                <article class="certificate-item">
+                    <div class="certificate-item__image">
+                        <div class="standard-badge">
+                            <div class="standard-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14"></path><path d="M9 21v-6h6v6"></path></svg></div>
+                            <span class="standard-badge__code">PVT. LTD.</span>
+                            <span class="standard-badge__sub">CIN Verified</span>
+                        </div>
+                    </div>
+                    <strong class="certificate-item__name">Incorporated Entity</strong>
+                    <p>CIN: U29100HR2025PTC134825 &bull; Sebrojtech Cranes Pvt. Ltd.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5-GATE INSPECTION WORKFLOW -->
+    <section class="qa-gates" aria-labelledby="gatesTitle">
+        <div class="about-wrap">
+            <div class="qa-gates__head">
+                <span class="section-kicker">5-stage process</span>
+                <h2 id="gatesTitle">Quality Inspection Gates</h2>
+            </div>
+            <div class="qa-gate-list">
+                <article class="qa-gate">
+                    <span class="qa-gate__num">01</span>
+                    <h3>Raw Steel &amp; Material Check</h3>
+                    <p>Verifying structural plate thickness, beam sections, wire rope grade and bought-out drive specifications before cutting begins.</p>
+                    <span class="qa-gate__tag">Incoming QA</span>
+                </article>
+                <article class="qa-gate">
+                    <span class="qa-gate__num">02</span>
+                    <h3>Fit-Up &amp; Weld Inspection</h3>
+                    <p>Checking girder camber, internal web stiffener spacing, diagonal squareness and visual weld continuity throughout fabrication.</p>
+                    <span class="qa-gate__tag">Fabrication</span>
+                </article>
+                <article class="qa-gate">
+                    <span class="qa-gate__num">03</span>
+                    <h3>Machining Tolerance Check</h3>
+                    <p>Inspecting bore concentricity, drum groove pitch, wheel tread profiles, shafts and keyways for quiet, aligned tracking.</p>
+                    <span class="qa-gate__tag">Dimensional</span>
+                </article>
+                <article class="qa-gate">
+                    <span class="qa-gate__num">04</span>
+                    <h3>Electrical &amp; Brake Testing</h3>
+                    <p>Testing control panel wiring, phase protection, limit switch cut-offs, pendant/RF signals and fail-safe electromagnetic brakes.</p>
+                    <span class="qa-gate__tag">Functional</span>
+                </article>
+                <article class="qa-gate">
+                    <span class="qa-gate__num">05</span>
+                    <h3>Safe-Working-Load Trial</h3>
+                    <p>Verifying smooth hoisting, cross-travel, long-travel and braking performance under load before final handover at your plant.</p>
+                    <span class="qa-gate__tag">Commissioning</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATUTORY DETAILS PANEL -->
+    <section class="about-corporate" aria-labelledby="statTitle">
+        <div class="about-wrap">
+            <span class="section-kicker">Verified registration</span>
+            <h2 id="statTitle" style="margin-top: 12px; font-size: clamp(1.9rem, 3.6vw, 2.8rem); font-weight: 800; text-transform: uppercase; line-height: 1.06;">Statutory Company Details</h2>
+            <div class="about-corporate__grid">
+                <article class="corp-card corp-card--dark" style="grid-column: 1 / -1;">
+                    <span class="corp-card__kicker">Official Record</span>
+                    <h3>Sebrojtech Cranes Private Limited</h3>
+                    <dl class="reg-table">
+                        <div class="reg-row"><dt>Legal Name</dt><dd>Sebrojtech Cranes Private Limited</dd></div>
+                        <div class="reg-row"><dt>CIN</dt><dd>U29100HR2025PTC134825</dd></div>
+                        <div class="reg-row"><dt>GSTIN</dt><dd>06ABQCS9112D1Z9</dd></div>
+                        <div class="reg-row"><dt>Date of Incorporation</dt><dd>05 August 2025</dd></div>
+                        <div class="reg-row"><dt>Registered Address</dt><dd>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</dd></div>
+                        <div class="reg-row"><dt>Enquiry Phone</dt><dd><a href="tel:+918047671012">+91 80476 71012</a></dd></div>
+                    </dl>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="about-cta">
+        <div class="about-wrap about-cta__inner">
+            <div><h2>Need Quality Docs or Crane Specifications?</h2><p>Reach out to our Faridabad office to request technical details for your project approval.</p></div>
+            <div class="about-cta__actions"><a href="tel:+918047671012" class="btn-dark">Call +91 80476 71012</a><a href="products.html" class="btn-outline-dark">Explore Products</a></div>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="contact">
+        <div class="site-footer__inner">
+            <div class="site-footer__directory">
+                <nav class="site-footer__column" aria-label="Products links"><h2>Products</h2><a href="product-single-girder.html">Single Girder EOT Cranes</a><a href="product-double-girder.html">Double Girder EOT Cranes</a><a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists</a><a href="product-jib-crane.html">Industrial Jib Cranes</a><a href="product-underslung.html">Underslung Crane Systems</a><a href="product-spares.html">Crane Spares &amp; Assemblies</a></nav>
+                <nav class="site-footer__column" aria-label="Company links"><h2>Company</h2><a href="about.html">About Sebroj</a><a href="infrastructure.html">Infrastructure</a><a href="values.html">Values &amp; Vision</a><a href="quality.html">Quality &amp; Standards</a><a href="gallery.html">Gallery</a></nav>
+                <nav class="site-footer__column" aria-label="Quality and standards"><h2>Quality &amp; Info</h2><a href="quality.html">IS 3177 / IS 807 Standards</a><a href="quality.html">Load &amp; Safety Testing</a><a href="infrastructure.html">Fabrication &amp; Machining</a><a href="tel:+918047671012">Request a Quote</a></nav>
+                <div class="site-footer__column site-footer__contact"><h2>Get in touch</h2><address>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</address><a href="tel:+918047671012">+91 80476 71012</a><span class="site-footer__reg"><strong>GSTIN:</strong> 06ABQCS9112D1Z9<br><strong>CIN:</strong> U29100HR2025PTC134825</span></div>
+            </div>
+            <div class="site-footer__signoff"><div><a class="site-footer__brand" href="index.html">Sebrojtech Cranes Private Limited</a><p class="site-footer__outro">SEBROJ <br><span>TECH CRANES</span></p></div></div>
+            <div class="site-footer__bottom"><div><span>&copy; 2026 Sebrojtech Cranes Private Limited. All rights reserved.</span></div><a href="#">Back to top <span aria-hidden="true">&#8593;</span></a></div>
+        </div>
+    </footer>
+
+    <dialog class="image-lightbox" id="imageLightbox" aria-label="Image preview"><button class="image-lightbox__close" id="imageLightboxClose" type="button" aria-label="Close image preview">&times;</button><figure><img id="imageLightboxPhoto" src="" alt=""><figcaption id="imageLightboxCaption"></figcaption></figure></dialog>
+</body>
+</html>

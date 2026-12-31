@@ -1,0 +1,274 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us &amp; FAQ | Sebroj Tech Cranes Pvt. Ltd.</title>
+    <meta name="description"
+        content="Contact Sebrojtech Cranes Private Limited in Ballabgarh, Faridabad for EOT crane quotes, hoist enquiries, spare parts and frequently asked questions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="infra-2.css">
+    <link rel="stylesheet" href="infra.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="glass.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body class="about-page">
+    <header class="nav" id="nav">
+        <div class="scrim" id="scrim"></div>
+        <div class="nav__inner">
+            <a href="index.html" class="logo" aria-label="Sebroj Tech Cranes Home"><img src="logo.png" alt="Sebroj Tech Cranes Pvt. Ltd."></a>
+            <button class="search-trigger header-search-trigger" id="headerSearchTrigger" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg></button>
+            <button class="header-explore-trigger" id="headerExploreTrigger" type="button" aria-expanded="false" aria-controls="explorePanel">Explore Sebroj</button>
+            <a class="header-contact-trigger" href="#enquiry">Get a Quote</a>
+            <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu explorePanel"><span></span></button>
+            <ul class="menu" id="menu">
+                <li class="drawer-head"><button class="drawer-close" id="close" type="button" aria-label="Close menu">&times;</button></li>
+                <li><a class="link" href="index.html">Home</a></li>
+                <li><a class="link" href="about.html">About Us</a></li>
+                <li class="has-dd">
+                    <button class="link" type="button" aria-expanded="false" aria-controls="productsDropdown">Products <i class="chev"></i></button>
+                    <ul class="dd" id="productsDropdown">
+                        <li><a href="product-single-girder.html">Single Girder EOT Cranes<small>Compact, efficient overhead lifting</small></a></li>
+                        <li><a href="product-double-girder.html">Double Girder EOT Cranes<small>Heavy-duty industrial bridge cranes</small></a></li>
+                        <li><a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists<small>Precision vertical lifting units</small></a></li>
+                        <li><a href="product-jib-crane.html">Industrial Jib Cranes<small>Pillar-mounted workstation lifting</small></a></li>
+                        <li><a href="product-underslung.html">Underslung Crane Systems<small>Space-saving suspended runway cranes</small></a></li>
+                        <li><a href="product-spares.html">Crane Spares &amp; Assemblies<small>Wheels, drums, hooks &amp; drive kits</small></a></li>
+                    </ul>
+                </li>
+                <li class="has-dd">
+                    <button class="link" type="button" aria-expanded="false" aria-controls="companyDropdown">Company <i class="chev"></i></button>
+                    <ul class="dd" id="companyDropdown">
+                        <li><a href="infrastructure.html">Infrastructure<small>Fabrication, machining &amp; testing</small></a></li>
+                        <li><a href="values.html">Values &amp; Vision<small>Our engineering principles</small></a></li>
+                        <li><a href="quality.html">Quality &amp; Standards<small>Compliance &amp; registrations</small></a></li>
+                    </ul>
+                </li>
+                <li><a class="link" href="gallery.html">Gallery</a></li>
+                <li><a class="link is-current" href="contact.html" aria-current="page">Contact</a></li>
+                <li><button class="cta" id="exploreTrigger" type="button">Explore Sebroj</button></li>
+                <li class="search-menu-item"><button class="search-trigger" id="searchTrigger" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg><span class="search-label">Search</span></button></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="mega-panel" id="explorePanel" aria-hidden="true"><div class="mega-inner"><aside class="mega-tabs"><button class="mega-tab active" data-tab="tab-about" type="button">About</button></aside><div class="mega-content"><button class="mega-close" id="exploreClose" type="button" aria-label="Close">&times;</button><div class="mega-tab-content active" id="tab-about"></div></div></div></div>
+
+    <div class="search-panel" id="searchPanel"><div class="search-panel-inner"><div class="search-top"><div class="search-input-wrap"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg><input type="search" id="siteSearch" placeholder="Search contact details, FAQ, address..." autocomplete="off" aria-label="Search" aria-controls="searchResults"></div><button class="search-close" id="searchClose" type="button" aria-label="Close search">&times;</button></div><div class="search-section"><h3>QUICK LINKS</h3><div class="popular-links"><a href="#enquiry"><strong>Enquiry Form</strong><span>Send your crane capacity &amp; span details.</span></a><a href="#location"><strong>Location &amp; Map</strong><span>Plot No. 4, Sohna Road, Ballabgarh.</span></a><a href="#faq"><strong>Frequently Asked Questions</strong><span>Answers on cranes, testing &amp; ordering.</span></a><a href="products.html"><strong>Products Catalog</strong><span>Explore all 6 lifting systems.</span></a></div></div><div class="search-section search-results-section" id="searchResultsSection" hidden><div class="search-results-heading"><h3>SEARCH RESULTS</h3><span id="searchResultCount" aria-live="polite"></span></div><div class="search-results" id="searchResults" role="list"></div><p class="search-results-empty" id="searchResultsEmpty" hidden>No matching results found.</p></div></div></div>
+
+    <!-- HERO -->
+    <section class="contact-hero">
+        <div class="about-wrap contact-hero__inner">
+            <div>
+                <nav class="page-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a><span>/</span>
+                    <span aria-current="page">Contact Us</span>
+                </nav>
+                <h1 class="contact-hero__title">Let’s Plan Your <span>Next Lifting</span> System</h1>
+                <p class="contact-hero__sub">
+                    Reach Sebrojtech Cranes Private Limited in Ballabgarh, Faridabad for EOT crane quotations,
+                    hoist requirements, spare parts or quick answers in our FAQ below.
+                </p>
+            </div>
+            <div class="contact-hero__actions">
+                <a href="tel:+918047671012" class="contact-pill-yellow">Call +91 80476 71012</a>
+                <a href="#faq" class="contact-pill-outline">View FAQ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN CONTACT SPLIT -->
+    <section class="contact-main" id="enquiry" aria-labelledby="enquiryTitle">
+        <div class="about-wrap contact-grid">
+
+            <!-- LEFT INFO CARD -->
+            <aside class="contact-info-card">
+                <div>
+                    <span class="section-kicker">Direct contact</span>
+                    <h2>Sebrojtech Cranes<br>Private Limited</h2>
+                    <p>
+                        Share your bay span, required capacity (SWL), lift height and indoor/outdoor duty.
+                        Our Faridabad team will guide you on the right configuration.
+                    </p>
+
+                    <div class="contact-channels">
+                        <div class="channel-box">
+                            <div class="channel-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.77.66 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.84.32 1.71.54 2.61.66A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div>
+                                <small>Business Enquiry Line</small>
+                                <a href="tel:+918047671012">+91 80476 71012</a>
+                            </div>
+                        </div>
+
+                        <div class="channel-box">
+                            <div class="channel-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <small>Registered Office &amp; Facility</small>
+                                <address>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</address>
+                            </div>
+                        </div>
+
+                        <div class="channel-box">
+                            <div class="channel-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                            </div>
+                            <div>
+                                <small>Key Contact</small>
+                                <strong>Sugriv Singh &bull; Director</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-stat-strip">
+                    <span><strong>GSTIN:</strong> 06ABQCS9112D1Z9</span>
+                    <span><strong>CIN:</strong> U29100HR2025PTC134825</span>
+                </div>
+            </aside>
+
+            <!-- RIGHT ENQUIRY FORM -->
+            <div class="contact-form-card">
+                <span class="section-kicker">Send enquiry</span>
+                <h2 id="enquiryTitle">Request a Crane Quotation</h2>
+                <p>Fill out your project requirements below and our summary helper will prepare your enquiry right away.</p>
+
+                <form class="cform" id="contactForm" novalidate>
+                    <div class="cform__group">
+                        <label for="cName">Full Name *</label>
+                        <input type="text" id="cName" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="cform__group">
+                        <label for="cCompany">Company Name</label>
+                        <input type="text" id="cCompany" name="company" placeholder="Your company / plant">
+                    </div>
+                    <div class="cform__group">
+                        <label for="cPhone">Phone / WhatsApp *</label>
+                        <input type="tel" id="cPhone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                    </div>
+                    <div class="cform__group">
+                        <label for="cEmail">Email Address</label>
+                        <input type="email" id="cEmail" name="email" placeholder="you@company.com">
+                    </div>
+                    <div class="cform__group">
+                        <label for="cProduct">Equipment Interested In</label>
+                        <select id="cProduct" name="product">
+                            <option value="Single Girder EOT Crane">Single Girder EOT Crane</option>
+                            <option value="Double Girder EOT Crane">Double Girder EOT Crane</option>
+                            <option value="Electric Wire Rope Hoist">Electric Wire Rope Hoist</option>
+                            <option value="Industrial Jib Crane">Industrial Jib Crane</option>
+                            <option value="Underslung Crane System">Underslung Crane System</option>
+                            <option value="Crane Spares & Assemblies">Crane Spares &amp; Assemblies</option>
+                            <option value="Custom Material Handling">Other / Custom Requirement</option>
+                        </select>
+                    </div>
+                    <div class="cform__group">
+                        <label for="cSpec">Capacity (SWL) &amp; Span</label>
+                        <input type="text" id="cSpec" name="spec" placeholder="e.g. 10 Ton, 18m span, 8m lift">
+                    </div>
+                    <div class="cform__group cform__group--full">
+                        <label for="cMessage">Project Details / Message *</label>
+                        <textarea id="cMessage" name="message" placeholder="Tell us about your workshop bay, indoor/outdoor use, timeline or spare part requirement..." required></textarea>
+                    </div>
+                    <div class="cform__submit">
+                        <button type="submit" class="cform__btn">Prepare Enquiry &#8594;</button>
+                        <span class="cform__hint">* Required fields &bull; Direct phone: +91 80476 71012</span>
+                    </div>
+                    <div class="cform__status" id="contactStatus" role="status" aria-live="polite" hidden></div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MAP SECTION -->
+    <section class="contact-map" id="location" aria-label="Sebroj Tech Cranes location map">
+        <div class="about-wrap map-frame-card">
+            <div class="map-frame-card__head">
+                <div>
+                    <strong>Sebrojtech Cranes Pvt. Ltd. &mdash; Ballabgarh, Faridabad</strong>
+                    <span>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004</span>
+                </div>
+                <a class="map-dir-btn"
+                    href="https://www.google.com/maps/search/?api=1&query=Plot+No+4+Nagar+Chowk+Sohna+Road+Ballabgarh+Faridabad+Haryana+121004"
+                    target="_blank" rel="noopener">Open in Google Maps &#8599;</a>
+            </div>
+            <iframe
+                title="Sebroj Tech Cranes location in Ballabgarh, Faridabad"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Nagar%20Chowk%20Sohna%20Road%20Ballabgarh%20Faridabad%20Haryana%20121004&t=&z=14&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE FAQ CONSOLE -->
+    <section class="pfaq" id="faq" aria-labelledby="faqTitle">
+        <div class="pfaq__inner">
+            <div class="pfaq__head">
+                <div>
+                    <span class="pfaq__kicker">Have questions?</span>
+                    <h2 id="faqTitle">Frequently Asked Questions</h2>
+                </div>
+                <p>Quick answers about Sebroj Tech cranes, hoists, standards, customization and ordering.</p>
+            </div>
+
+            <div class="pfaq__console">
+                <div class="pfaq__tabs" id="pfaq-tabs" role="tablist" aria-label="FAQ questions" aria-orientation="vertical"></div>
+
+                <div class="pfaq__card" id="pfaq-card" role="tabpanel" aria-live="polite">
+                    <div class="pfaq__glow" aria-hidden="true"></div>
+                    <svg class="pfaq__rings" viewBox="0 0 100 100" aria-hidden="true">
+                        <circle class="pfaq__r1" cx="50" cy="50" r="49" pathLength="1" />
+                        <circle class="pfaq__r2" cx="50" cy="50" r="34" pathLength="1" />
+                    </svg>
+                    <div class="pfaq__wm" id="pfaq-wm" aria-hidden="true">01</div>
+                    <div class="pfaq__top">
+                        <span class="pfaq__cat" id="pfaq-cat"></span>
+                        <span class="pfaq__count" id="pfaq-count"></span>
+                    </div>
+                    <div class="pfaq__body">
+                        <h3 id="pfaq-qh"></h3>
+                        <p id="pfaq-qa"></p>
+                        <a class="pfaq__rel" id="pfaq-rel" href="products.html" hidden><b id="pfaq-relt"></b> <span aria-hidden="true">&#8594;</span></a>
+                    </div>
+                    <div class="pfaq__foot">
+                        <div class="pfaq__nav">
+                            <button class="pfaq__round" id="pfaq-prev" type="button" aria-label="Previous question"><svg viewBox="0 0 24 24"><path d="M20 12H5" /><path d="M11 6l-6 6 6 6" /></svg></button>
+                            <button class="pfaq__round" id="pfaq-next" type="button" aria-label="Next question"><svg class="pfaq__ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" pathLength="1" /></svg><svg viewBox="0 0 24 24"><path d="M4 12h15" /><path d="M13 6l6 6-6 6" /></svg></button>
+                            <button class="pfaq__round pfaq__round--pp" id="pfaq-pp" type="button" aria-label="Pause auto-play"><svg class="pfaq__ic-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg><svg class="pfaq__ic-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.85l11-6.8a1 1 0 0 0 0-1.7l-11-6.8A1 1 0 0 0 8 5.2z" /></svg></button>
+                        </div>
+                        <a class="pfaq__ask" href="#enquiry">Ask our team <span aria-hidden="true">&#8594;</span></a>
+                    </div>
+                    <div class="pfaq__bar" id="pfaq-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="contact">
+        <div class="site-footer__inner">
+            <div class="site-footer__directory">
+                <nav class="site-footer__column" aria-label="Products links"><h2>Products</h2><a href="product-single-girder.html">Single Girder EOT Cranes</a><a href="product-double-girder.html">Double Girder EOT Cranes</a><a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists</a><a href="product-jib-crane.html">Industrial Jib Cranes</a><a href="product-underslung.html">Underslung Crane Systems</a><a href="product-spares.html">Crane Spares &amp; Assemblies</a></nav>
+                <nav class="site-footer__column" aria-label="Company links"><h2>Company</h2><a href="about.html">About Sebroj</a><a href="infrastructure.html">Infrastructure</a><a href="values.html">Values &amp; Vision</a><a href="quality.html">Quality &amp; Standards</a><a href="gallery.html">Gallery</a></nav>
+                <nav class="site-footer__column" aria-label="Quality and standards"><h2>Quality &amp; Info</h2><a href="quality.html">IS 3177 / IS 807 Standards</a><a href="quality.html">Load &amp; Safety Testing</a><a href="infrastructure.html">Fabrication &amp; Machining</a><a href="contact.html">Contact &amp; FAQ</a></nav>
+                <div class="site-footer__column site-footer__contact"><h2>Get in touch</h2><address>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</address><a href="tel:+918047671012">+91 80476 71012</a><span class="site-footer__reg"><strong>GSTIN:</strong> 06ABQCS9112D1Z9<br><strong>CIN:</strong> U29100HR2025PTC134825</span></div>
+            </div>
+            <div class="site-footer__signoff"><div><a class="site-footer__brand" href="index.html">Sebrojtech Cranes Private Limited</a><p class="site-footer__outro">SEBROJ <br><span>TECH CRANES</span></p></div></div>
+            <div class="site-footer__bottom"><div><span>&copy; 2026 Sebrojtech Cranes Private Limited. All rights reserved.</span></div><a href="#">Back to top <span aria-hidden="true">&#8593;</span></a></div>
+        </div>
+    </footer>
+
+    <dialog class="image-lightbox" id="imageLightbox" aria-label="Image preview"><button class="image-lightbox__close" id="imageLightboxClose" type="button" aria-label="Close image preview">&times;</button><figure><img id="imageLightboxPhoto" src="" alt=""><figcaption id="imageLightboxCaption"></figcaption></figure></dialog>
+</body>
+</html>

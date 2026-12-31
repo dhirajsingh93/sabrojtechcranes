@@ -1,0 +1,548 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Sebroj Tech Cranes Pvt. Ltd.</title>
+    <meta name="description"
+        content="Browse Single Girder EOT Cranes, Double Girder EOT Cranes, Electric Wire Rope Hoists, Industrial Jib Cranes, Underslung Crane Systems and Spare Assemblies by Sebroj Tech Cranes.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="infra-2.css">
+    <link rel="stylesheet" href="infra.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="products.css">
+
+    <link rel="stylesheet" href="glass.css">
+    <script src="app.js" defer></script>
+</head>
+
+
+<body class="about-page products-page">
+
+
+    <!-- =====================================================
+         NAVBAR
+    ===================================================== -->
+
+    <header class="nav" id="nav">
+        <div class="scrim" id="scrim"></div>
+        <div class="nav__inner">
+            <a href="index.html" class="logo" aria-label="Sebroj Tech Cranes Home">
+                <img src="logo.png" alt="Sebroj Tech Cranes Pvt. Ltd.">
+            </a>
+
+            <button class="search-trigger header-search-trigger" id="headerSearchTrigger" type="button"
+                aria-label="Open search">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.5"></circle>
+                    <path d="M16 16l5 5"></path>
+                </svg>
+            </button>
+
+            <button class="header-explore-trigger" id="headerExploreTrigger" type="button" aria-expanded="false"
+                aria-controls="explorePanel">Explore Sebroj</button>
+
+            <a class="header-contact-trigger" href="contact.html#enquiry">Get a Quote</a>
+
+            <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="menu explorePanel"><span></span></button>
+
+            <ul class="menu" id="menu">
+                <li class="drawer-head">
+                    <button class="drawer-close" id="close" type="button" aria-label="Close menu">&times;</button>
+                </li>
+                <li><a class="link" href="index.html">Home</a></li>
+                <li><a class="link" href="about.html">About Us</a></li>
+                <li class="has-dd">
+                    <button class="link is-current" type="button" aria-expanded="false"
+                        aria-controls="productsDropdown">Products <i class="chev"></i></button>
+                    <ul class="dd" id="productsDropdown">
+                        <li><a href="product-single-girder.html">Single Girder EOT Cranes<small>Compact, efficient overhead lifting</small></a></li>
+                        <li><a href="product-double-girder.html">Double Girder EOT Cranes<small>Heavy-duty industrial bridge cranes</small></a></li>
+                        <li><a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists<small>Precision vertical lifting units</small></a></li>
+                        <li><a href="product-jib-crane.html">Industrial Jib Cranes<small>Pillar-mounted workstation lifting</small></a></li>
+                        <li><a href="product-underslung.html">Underslung Crane Systems<small>Space-saving suspended runway cranes</small></a></li>
+                        <li><a href="product-spares.html">Crane Spares &amp; Assemblies<small>Wheels, drums, hooks &amp; drive kits</small></a></li>
+                    </ul>
+                </li>
+                <li class="has-dd">
+                    <button class="link" type="button" aria-expanded="false" aria-controls="companyDropdown">Company <i class="chev"></i></button>
+                    <ul class="dd" id="companyDropdown">
+                        <li><a href="infrastructure.html">Infrastructure<small>Fabrication, machining &amp; testing</small></a></li>
+                        <li><a href="values.html">Values &amp; Vision<small>Our engineering principles</small></a></li>
+                        <li><a href="quality.html">Quality &amp; Standards<small>Compliance &amp; registrations</small></a></li>
+                    </ul>
+                </li>
+                <li><a class="link" href="gallery.html">Gallery</a></li>
+                <li><a class="link" href="contact.html">Contact</a></li>
+                <li><button class="cta" id="exploreTrigger" type="button">Explore Sebroj</button></li>
+                <li class="search-menu-item">
+                    <button class="search-trigger" id="searchTrigger" type="button" aria-label="Open search">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="11" cy="11" r="6.5"></circle>
+                            <path d="M16 16l5 5"></path>
+                        </svg>
+                        <span class="search-label">Search</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="mega-panel" id="explorePanel" aria-hidden="true">
+        <div class="mega-inner">
+            <aside class="mega-tabs"><button class="mega-tab active" data-tab="tab-about" type="button">About</button></aside>
+            <div class="mega-content">
+                <button class="mega-close" id="exploreClose" type="button" aria-label="Close">&times;</button>
+                <div class="mega-tab-content active" id="tab-about"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+        <div class="search-panel-inner">
+            <div class="search-top">
+                <div class="search-input-wrap">
+                    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg>
+                    <input type="search" id="siteSearch" placeholder="Search EOT cranes, hoists, jib cranes, spares..."
+                        autocomplete="off" aria-label="Search Sebroj Tech Cranes products" aria-controls="searchResults">
+                </div>
+                <button class="search-close" id="searchClose" type="button" aria-label="Close search">&times;</button>
+            </div>
+            <div class="search-section">
+                <h3>POPULAR SEARCHES</h3>
+                <div class="popular-searches">
+                    <button type="button">Single Girder</button>
+                    <button type="button">Double Girder</button>
+                    <button type="button">Wire Rope Hoist</button>
+                    <button type="button">Jib Crane</button>
+                    <button type="button">Underslung</button>
+                    <button type="button">Spares</button>
+                </div>
+            </div>
+            <div class="search-section">
+                <h3>PRODUCT PAGES</h3>
+                <div class="popular-links">
+                    <a href="product-single-girder.html"><strong>Single Girder EOT Cranes</strong><span>Compact overhead bridge cranes for workshops.</span></a>
+                    <a href="product-double-girder.html"><strong>Double Girder EOT Cranes</strong><span>Heavy-duty twin box-girder systems.</span></a>
+                    <a href="product-wire-rope-hoist.html"><strong>Electric Wire Rope Hoists</strong><span>Precision vertical lifting hoist units.</span></a>
+                    <a href="product-jib-crane.html"><strong>Industrial Jib Cranes</strong><span>Pillar and wall-mounted jib cranes.</span></a>
+                </div>
+            </div>
+            <div class="search-section search-results-section" id="searchResultsSection" hidden>
+                <div class="search-results-heading"><h3>SEARCH RESULTS</h3><span id="searchResultCount" aria-live="polite"></span></div>
+                <div class="search-results" id="searchResults" role="list"></div>
+                <p class="search-results-empty" id="searchResultsEmpty" hidden>No matching products found.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =====================================================
+         MODERN ASYMMETRIC CATALOG HERO
+    ===================================================== -->
+
+    <section class="prod-hero">
+        <div class="about-wrap prod-hero__grid">
+            <div>
+                <nav class="page-breadcrumb" aria-label="Breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span aria-hidden="true">/</span>
+                    <span aria-current="page">Products</span>
+                </nav>
+                <h1 class="prod-hero__title">Built For <span>Heavy Lifting.</span><br>Sized To Your Bay.</h1>
+                <p class="prod-hero__sub">
+                    Explore our complete industrial lifting lineup — every system gets its own detailed
+                    specification page covering structure, features, applications and mounting options.
+                </p>
+                <div class="prod-hero__quick" aria-label="Jump to product page">
+                    <a href="product-single-girder.html">01 Single Girder</a>
+                    <a href="product-double-girder.html">02 Double Girder</a>
+                    <a href="product-wire-rope-hoist.html">03 Wire Rope Hoist</a>
+                    <a href="product-jib-crane.html">04 Jib Crane</a>
+                    <a href="product-underslung.html">05 Underslung</a>
+                    <a href="product-spares.html">06 Spares</a>
+                </div>
+            </div>
+
+            <div class="prod-hero__mosaic" aria-hidden="true">
+                <a href="product-double-girder.html" class="mosaic-card mosaic-card--tall">
+                    <img src="images/infra-installation.jpg" alt="Double girder overhead EOT crane">
+                    <span>Overhead EOT Cranes</span>
+                </a>
+                <a href="product-jib-crane.html" class="mosaic-card">
+                    <img src="images/prod-jib.jpg" alt="Industrial Jib Crane">
+                    <span>Jib Cranes</span>
+                </a>
+                <a href="product-underslung.html" class="mosaic-card">
+                    <img src="images/prod-underslung.jpg" alt="Underslung Crane System">
+                    <span>Underslung Systems</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         FILTER BAR
+    ===================================================== -->
+
+    <section class="prod-filter-section" aria-label="Filter products by category">
+        <div class="about-wrap prod-filter-bar">
+            <div class="prod-filter-pills" role="tablist" aria-label="Product categories">
+                <button class="prod-filter-btn is-active" type="button" role="tab" aria-selected="true"
+                    data-filter="all">All (6)</button>
+                <button class="prod-filter-btn" type="button" role="tab" aria-selected="false"
+                    data-filter="eot">EOT Cranes</button>
+                <button class="prod-filter-btn" type="button" role="tab" aria-selected="false"
+                    data-filter="hoists">Hoists</button>
+                <button class="prod-filter-btn" type="button" role="tab" aria-selected="false"
+                    data-filter="workstation">Jib &amp; Underslung</button>
+                <button class="prod-filter-btn" type="button" role="tab" aria-selected="false"
+                    data-filter="spares">Spares &amp; Drives</button>
+            </div>
+            <span class="prod-filter-count" id="prodFilterCount">Showing 6 of 6 products</span>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         3-COLUMN INDUSTRIAL PRODUCT GRID
+    ===================================================== -->
+
+    <section class="prod-grid-section" aria-label="Sebroj Tech product catalog">
+        <div class="about-wrap prod-grid">
+
+            <!-- 01 -->
+            <article class="pcard product-card prod-item" data-category="eot">
+                <a href="product-single-girder.html" class="pcard__media">
+                    <div class="pcard__top">
+                        <span class="pcard__num">01</span>
+                        <span class="pcard__cat">EOT Cranes</span>
+                    </div>
+                    <img src="images/infra-installation.jpg" alt="Single Girder EOT Cranes" loading="lazy">
+                </a>
+                <div class="pcard__body">
+                    <h2>Single Girder EOT Cranes</h2>
+                    <p>Compact, cost-efficient overhead bridge cranes with integrated wire rope hoist for workshops and warehouses.</p>
+                    <div class="pcard__chips">
+                        <span>IS 3177 / 807</span>
+                        <span>Low Dead Weight</span>
+                        <span>Custom Span</span>
+                    </div>
+                    <div class="pcard__foot">
+                        <a href="product-single-girder.html" class="pcard__cta">View Full Specs <span>&#8594;</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="pcard product-card prod-item" data-category="eot">
+                <a href="product-double-girder.html" class="pcard__media">
+                    <div class="pcard__top">
+                        <span class="pcard__num">02</span>
+                        <span class="pcard__cat">EOT Cranes</span>
+                    </div>
+                    <img src="images/infra-fabrication.jpg" alt="Double Girder EOT Cranes" loading="lazy">
+                </a>
+                <div class="pcard__body">
+                    <h2>Double Girder EOT Cranes</h2>
+                    <p>Heavy-duty twin box-girder cranes engineered for higher loads, wider spans, walkways and continuous duty.</p>
+                    <div class="pcard__chips">
+                        <span>Twin Box Girder</span>
+                        <span>Top-Running Crab</span>
+                        <span>Cabin / RF</span>
+                    </div>
+                    <div class="pcard__foot">
+                        <a href="product-double-girder.html" class="pcard__cta">View Full Specs <span>&#8594;</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="pcard product-card prod-item" data-category="hoists">
+                <a href="product-wire-rope-hoist.html" class="pcard__media">
+                    <div class="pcard__top">
+                        <span class="pcard__num">03</span>
+                        <span class="pcard__cat">Hoists</span>
+                    </div>
+                    <img src="images/infra-testing.jpg" alt="Electric Wire Rope Hoists" loading="lazy">
+                </a>
+                <div class="pcard__body">
+                    <h2>Electric Wire Rope Hoists</h2>
+                    <p>Modular vertical lifting units with grooved rope drums, fail-safe braking and smooth pendant or radio controls.</p>
+                    <div class="pcard__chips">
+                        <span>Grooved Drum</span>
+                        <span>SWL Tested</span>
+                        <span>Monorail / EOT</span>
+                    </div>
+                    <div class="pcard__foot">
+                        <a href="product-wire-rope-hoist.html" class="pcard__cta">View Full Specs <span>&#8594;</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="pcard product-card prod-item" data-category="workstation">
+                <a href="product-jib-crane.html" class="pcard__media">
+                    <div class="pcard__top">
+                        <span class="pcard__num">04</span>
+                        <span class="pcard__cat">Workstation</span>
+                    </div>
+                    <img src="images/prod-jib.jpg" alt="Industrial Jib Cranes" loading="lazy">
+                </a>
+                <div class="pcard__body">
+                    <h2>Industrial Jib Cranes</h2>
+                    <p>Pillar-mounted and wall-mounted jib cranes for fast CNC machine loading, welding cells and spot lifting.</p>
+                    <div class="pcard__chips">
+                        <span>180&deg;–360&deg; Slew</span>
+                        <span>Pillar / Wall</span>
+                        <span>Compact Base</span>
+                    </div>
+                    <div class="pcard__foot">
+                        <a href="product-jib-crane.html" class="pcard__cta">View Full Specs <span>&#8594;</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 05 -->
+            <article class="pcard product-card prod-item" data-category="workstation">
+                <a href="product-underslung.html" class="pcard__media">
+                    <div class="pcard__top">
+                        <span class="pcard__num">05</span>
+                        <span class="pcard__cat">Suspended</span>
+                    </div>
+                    <img src="images/prod-underslung.jpg" alt="Underslung Crane Systems" loading="lazy">
+                </a>
+                <div class="pcard__body">
+                    <h2>Underslung Crane Systems</h2>
+                    <p>Ceiling-suspended bridge and monorail cranes maximizing usable floor space without heavy floor columns.</p>
+                    <div class="pcard__chips">
+                        <span>Roof-Suspended</span>
+                        <span>Low Headroom</span>
+                        <span>Wide Reach</span>
+                    </div>
+                    <div class="pcard__foot">
+                        <a href="product-underslung.html" class="pcard__cta">View Full Specs <span>&#8594;</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 06 -->
+            <article class="pcard product-card prod-item" data-category="spares">
+                <a href="product-spares.html" class="pcard__media">
+                    <div class="pcard__top">
+                        <span class="pcard__num">06</span>
+                        <span class="pcard__cat">Spares &amp; Drives</span>
+                    </div>
+                    <img src="images/infra-machining.jpg" alt="Crane Spares and Assemblies" loading="lazy">
+                </a>
+                <div class="pcard__body">
+                    <h2>Crane Spares &amp; Assemblies</h2>
+                    <p>CNC-machined flanged wheels, rope drums, forged hooks, end carriages, gearboxes, festoons and panels.</p>
+                    <div class="pcard__chips">
+                        <span>CNC Machined</span>
+                        <span>Custom Drawing</span>
+                        <span>Drive Kits</span>
+                    </div>
+                    <div class="pcard__foot">
+                        <a href="product-spares.html" class="pcard__cta">View Full Specs <span>&#8594;</span></a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         QUICK COMPARISON TABLE
+    ===================================================== -->
+
+    <section class="prod-compare" id="compare" aria-labelledby="compareTitle">
+        <div class="about-wrap">
+            <div class="prod-compare__head">
+                <span class="section-kicker">Selection guide</span>
+                <h2 id="compareTitle">Compare Crane Configurations</h2>
+                <p>Click any equipment name to open its dedicated specification and application page.</p>
+            </div>
+
+            <div class="prod-table-wrap">
+                <table class="prod-table">
+                    <thead>
+                        <tr>
+                            <th>Equipment</th>
+                            <th>Structure</th>
+                            <th>Mounting</th>
+                            <th>Best For</th>
+                            <th>Controls</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="product-single-girder.html">Single Girder EOT</a></td>
+                            <td>One girder + bottom hoist</td>
+                            <td>Runway beams / gantry</td>
+                            <td>Workshops &amp; warehouses</td>
+                            <td>Pendant / Radio</td>
+                        </tr>
+                        <tr>
+                            <td><a href="product-double-girder.html">Double Girder EOT</a></td>
+                            <td>Twin box girders + top crab</td>
+                            <td>Heavy-duty runway</td>
+                            <td>Heavy steel &amp; continuous bays</td>
+                            <td>Pendant / Radio / Cabin</td>
+                        </tr>
+                        <tr>
+                            <td><a href="product-wire-rope-hoist.html">Wire Rope Hoist</a></td>
+                            <td>Compact drum &amp; brake unit</td>
+                            <td>Monorail / EOT / fixed</td>
+                            <td>Vertical beam or crane lifting</td>
+                            <td>Push-Button / Radio</td>
+                        </tr>
+                        <tr>
+                            <td><a href="product-jib-crane.html">Jib Crane</a></td>
+                            <td>Rotating boom + hoist</td>
+                            <td>Pillar / wall-mounted</td>
+                            <td>CNC cells &amp; spot lifting</td>
+                            <td>Manual / Motorized</td>
+                        </tr>
+                        <tr>
+                            <td><a href="product-underslung.html">Underslung Crane</a></td>
+                            <td>Suspended bridge girder</td>
+                            <td>Roof truss bottom flange</td>
+                            <td>Low headroom / no columns</td>
+                            <td>Pendant / Radio</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         QUOTE CHECKLIST
+    ===================================================== -->
+
+    <section class="prod-checklist" id="checklist" aria-labelledby="checklistTitle">
+        <div class="about-wrap">
+            <div class="prod-checklist__head">
+                <span class="section-kicker">Fast quotation guide</span>
+                <h2 id="checklistTitle">What to Share for a Crane Quote</h2>
+            </div>
+
+            <div class="prod-checklist__grid">
+                <article class="checklist-card">
+                    <span class="checklist-card__num">01</span>
+                    <h3>Lifting Capacity (SWL)</h3>
+                    <p>Safe working load requirement in tonnes and the typical material or machinery handled.</p>
+                </article>
+                <article class="checklist-card">
+                    <span class="checklist-card__num">02</span>
+                    <h3>Span &amp; Lifting Height</h3>
+                    <p>Rail-to-rail span, runway length, clear headroom and required hook travel height.</p>
+                </article>
+                <article class="checklist-card">
+                    <span class="checklist-card__num">03</span>
+                    <h3>Duty Cycle &amp; Environment</h3>
+                    <p>Indoor or outdoor bay, daily operating hours, lift frequency and ambient conditions.</p>
+                </article>
+                <article class="checklist-card">
+                    <span class="checklist-card__num">04</span>
+                    <h3>Power &amp; Controls</h3>
+                    <p>Power supply details, festoon/DSL busbar preference and pendant, RF or cabin control.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         CTA BAND
+    ===================================================== -->
+
+    <section class="about-cta">
+        <div class="about-wrap about-cta__inner">
+            <div>
+                <h2>Need help selecting the right crane?</h2>
+                <p>Call our Ballabgarh, Faridabad team with your bay dimensions and load requirement.</p>
+            </div>
+            <div class="about-cta__actions">
+                <a href="tel:+918047671012" class="btn-dark">Call +91 80476 71012</a>
+                <a href="about.html" class="btn-outline-dark">About Sebroj Tech</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="site-footer" id="contact">
+        <div class="site-footer__inner">
+            <div class="site-footer__directory">
+                <nav class="site-footer__column" aria-label="Products links">
+                    <h2>Products</h2>
+                    <a href="product-single-girder.html">Single Girder EOT Cranes</a>
+                    <a href="product-double-girder.html">Double Girder EOT Cranes</a>
+                    <a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists</a>
+                    <a href="product-jib-crane.html">Industrial Jib Cranes</a>
+                    <a href="product-underslung.html">Underslung Crane Systems</a>
+                    <a href="product-spares.html">Crane Spares &amp; Assemblies</a>
+                </nav>
+                <nav class="site-footer__column" aria-label="Company links">
+                    <h2>Company</h2>
+                    <a href="about.html">About Sebroj</a>
+                    <a href="infrastructure.html">Infrastructure</a>
+                    <a href="values.html">Values &amp; Vision</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html#faq">FAQ</a>
+                </nav>
+                <nav class="site-footer__column" aria-label="Quality and standards">
+                    <h2>Quality &amp; Info</h2>
+                    <a href="quality.html">IS 3177 / IS 807 Standards</a>
+                    <a href="quality.html">Load &amp; Safety Testing</a>
+                    <a href="infrastructure.html">Fabrication &amp; Machining</a>
+                    <a href="tel:+918047671012">Request a Quote</a>
+                </nav>
+                <div class="site-footer__column site-footer__contact">
+                    <h2>Get in touch</h2>
+                    <address>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</address>
+                    <a href="tel:+918047671012">+91 80476 71012</a>
+                    <span class="site-footer__reg">
+                        <strong>GSTIN:</strong> 06ABQCS9112D1Z9<br>
+                        <strong>CIN:</strong> U29100HR2025PTC134825
+                    </span>
+                </div>
+            </div>
+            <div class="site-footer__signoff">
+                <div>
+                    <a class="site-footer__brand" href="index.html">Sebrojtech Cranes Private Limited</a>
+                    <p class="site-footer__outro">SEBROJ <br><span>TECH CRANES</span></p>
+                </div>
+            </div>
+            <div class="site-footer__bottom">
+                <div><span>&copy; 2026 Sebrojtech Cranes Private Limited. All rights reserved.</span></div>
+                <a href="#">Back to top <span aria-hidden="true">&#8593;</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <dialog class="image-lightbox" id="imageLightbox" aria-label="Image preview">
+        <button class="image-lightbox__close" id="imageLightboxClose" type="button" aria-label="Close image preview">&times;</button>
+        <figure><img id="imageLightboxPhoto" src="" alt=""><figcaption id="imageLightboxCaption"></figcaption></figure>
+    </dialog>
+
+</body>
+
+</html>

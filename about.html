@@ -1,0 +1,684 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | Sebroj Tech Cranes Pvt. Ltd.</title>
+    <meta name="description"
+        content="Learn about Sebrojtech Cranes Private Limited, a Ballabgarh, Faridabad manufacturer of Overhead EOT Cranes, Wire Rope Hoists, Jib Cranes and custom material handling systems.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="infra-2.css">
+    <link rel="stylesheet" href="infra.css">
+    <link rel="stylesheet" href="about.css">
+
+    <link rel="stylesheet" href="glass.css">
+    <script src="app.js" defer></script>
+</head>
+
+
+<body class="about-page">
+
+
+    <!-- =====================================================
+         NAVBAR
+    ===================================================== -->
+
+    <header class="nav" id="nav">
+
+        <div class="scrim" id="scrim"></div>
+
+        <div class="nav__inner">
+
+            <a href="index.html" class="logo" aria-label="Sebroj Tech Cranes Home">
+                <img src="logo.png" alt="Sebroj Tech Cranes Pvt. Ltd.">
+            </a>
+
+            <button class="search-trigger header-search-trigger" id="headerSearchTrigger" type="button"
+                aria-label="Open search">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.5"></circle>
+                    <path d="M16 16l5 5"></path>
+                </svg>
+            </button>
+
+            <button class="header-explore-trigger" id="headerExploreTrigger" type="button" aria-expanded="false"
+                aria-controls="explorePanel">
+                Explore Sebroj
+            </button>
+
+            <a class="header-contact-trigger" href="contact.html#enquiry">Get a Quote</a>
+
+            <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"
+                aria-controls="menu explorePanel">
+                <span></span>
+            </button>
+
+            <ul class="menu" id="menu">
+
+                <li class="drawer-head">
+                    <button class="drawer-close" id="close" type="button" aria-label="Close menu">&times;</button>
+                </li>
+
+                <li>
+                    <a class="link" href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a class="link is-current" href="about.html" aria-current="page">About Us</a>
+                </li>
+
+                <li class="has-dd">
+                    <button class="link" type="button" aria-expanded="false" aria-controls="productsDropdown">
+                        Products
+                        <i class="chev"></i>
+                    </button>
+
+                    <ul class="dd" id="productsDropdown">
+                        <li>
+                            <a href="product-single-girder.html">
+                                Single Girder EOT Cranes
+                                <small>Compact, efficient overhead lifting</small>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="product-double-girder.html">
+                                Double Girder EOT Cranes
+                                <small>Heavy-duty industrial bridge cranes</small>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="product-wire-rope-hoist.html">
+                                Electric Wire Rope Hoists
+                                <small>Precision vertical lifting units</small>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="product-jib-crane.html">
+                                Industrial Jib Cranes
+                                <small>Pillar-mounted workstation lifting</small>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="product-underslung.html">
+                                Underslung Crane Systems
+                                <small>Space-saving suspended runway cranes</small>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="has-dd">
+                    <button class="link" type="button" aria-expanded="false" aria-controls="companyDropdown">
+                        Company
+                        <i class="chev"></i>
+                    </button>
+
+                    <ul class="dd" id="companyDropdown">
+                        <li>
+                            <a href="infrastructure.html">
+                                Infrastructure
+                                <small>Fabrication, machining &amp; testing</small>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#values">
+                                Values &amp; Vision
+                                <small>Our engineering principles</small>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#corporate">
+                                Company Details
+                                <small>Leadership &amp; registrations</small>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li>
+                    <a class="link" href="gallery.html">Gallery</a>
+                </li>
+
+                <li>
+                    <a class="link" href="contact.html">Contact</a>
+                </li>
+
+                <li>
+                    <button class="cta" id="exploreTrigger" type="button">Explore Sebroj</button>
+                </li>
+
+                <li class="search-menu-item">
+                    <button class="search-trigger" id="searchTrigger" type="button" aria-label="Open search">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="11" cy="11" r="6.5"></circle>
+                            <path d="M16 16l5 5"></path>
+                        </svg>
+                        <span class="search-label">Search</span>
+                    </button>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </header>
+
+
+    <!-- HIDDEN EXPLORE PANEL (kept for app.js bindings) -->
+    <div class="mega-panel" id="explorePanel" aria-hidden="true">
+        <div class="mega-inner">
+            <aside class="mega-tabs">
+                <button class="mega-tab active" data-tab="tab-about" type="button">About</button>
+            </aside>
+            <div class="mega-content">
+                <button class="mega-close" id="exploreClose" type="button" aria-label="Close">&times;</button>
+                <div class="mega-tab-content active" id="tab-about"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SEARCH PANEL -->
+    <div class="search-panel" id="searchPanel">
+        <div class="search-panel-inner">
+            <div class="search-top">
+                <div class="search-input-wrap">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="6.5"></circle>
+                        <path d="M16 16l5 5"></path>
+                    </svg>
+                    <input type="search" id="siteSearch"
+                        placeholder="Search about Sebroj Tech, values, leadership, or details..." autocomplete="off"
+                        aria-label="Search Sebroj Tech Cranes website" aria-controls="searchResults">
+                </div>
+                <button class="search-close" id="searchClose" type="button" aria-label="Close search">&times;</button>
+            </div>
+
+            <div class="search-section">
+                <h3>POPULAR SEARCHES</h3>
+                <div class="popular-searches">
+                    <button type="button">EOT Cranes</button>
+                    <button type="button">Fabrication</button>
+                    <button type="button">Safety</button>
+                    <button type="button">Vision</button>
+                    <button type="button">Leadership</button>
+                    <button type="button">GSTIN</button>
+                </div>
+            </div>
+
+            <div class="search-section">
+                <h3>QUICK LINKS</h3>
+                <div class="popular-links">
+                    <a href="products.html">
+                        <strong>Our Products | Sebroj Tech</strong>
+                        <span>Explore EOT cranes, wire rope hoists and jib systems.</span>
+                    </a>
+                    <a href="#process">
+                        <strong>How We Build</strong>
+                        <span>From bay layout study to load testing and commissioning.</span>
+                    </a>
+                    <a href="#corporate">
+                        <strong>Leadership &amp; Registration</strong>
+                        <span>Directors, CIN, GSTIN and Ballabgarh office details.</span>
+                    </a>
+                    <a href="#contact">
+                        <strong>Contact Sebroj Tech</strong>
+                        <span>Talk to our team about your lifting requirement.</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="search-section search-results-section" id="searchResultsSection" hidden>
+                <div class="search-results-heading">
+                    <h3>SEARCH RESULTS</h3>
+                    <span id="searchResultCount" aria-live="polite"></span>
+                </div>
+                <div class="search-results" id="searchResults" role="list"></div>
+                <p class="search-results-empty" id="searchResultsEmpty" hidden>
+                    No matching sections found.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =====================================================
+         SUBPAGE HERO
+    ===================================================== -->
+
+    <section class="page-hero">
+        <img class="page-hero__img" src="images/infra-fabrication.jpg"
+            alt="Fabricating a heavy golden-yellow crane box girder at Sebroj Tech Cranes">
+        <div class="page-hero__shade" aria-hidden="true"></div>
+        <div class="page-hero__inner">
+            <nav class="page-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span aria-hidden="true">/</span>
+                <span aria-current="page">About Us</span>
+            </nav>
+            <h1 class="page-hero__title">Engineering Reliable<br>Overhead Lifting Systems</h1>
+            <p class="page-hero__subtitle">
+                Based in Ballabgarh, Faridabad, Sebrojtech Cranes Private Limited builds rugged,
+                safety-focused EOT cranes, wire rope hoists and material handling equipment tailored
+                to industrial factory floors.
+            </p>
+            <a href="#contact" class="hero__cta">
+                Request a Quote
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 12h15"></path>
+                    <path d="M13 6l6 6-6 6"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         COMPANY OVERVIEW
+    ===================================================== -->
+
+    <section class="about-overview" aria-labelledby="overviewTitle">
+        <div class="about-wrap about-overview__grid">
+            <div class="about-overview__copy">
+                <span class="section-kicker">Who we are</span>
+                <h2 id="overviewTitle">Sebrojtech Cranes<br>Private Limited</h2>
+                <p>
+                    Sebrojtech Cranes Private Limited is an active industrial crane manufacturer
+                    headquartered in the Ballabgarh industrial belt of Faridabad, Haryana. We design,
+                    fabricate and supply overhead material handling equipment — including Single and
+                    Double Girder EOT Cranes, Electric Wire Rope Hoists, Jib Cranes, Underslung Crane
+                    Systems and precision spare assemblies.
+                </p>
+                <p>
+                    Every project starts with your actual factory layout: load capacity, bridge span,
+                    lifting height, duty cycle and floor constraints. By pairing solid box-girder
+                    fabrication with machined drive components and thorough pre-handover inspection,
+                    we help workshops and manufacturing plants move heavy loads safely with minimal
+                    downtime.
+                </p>
+                <div class="about-overview__tags">
+                    <span>Single &amp; Double Girder</span>
+                    <span>Wire Rope Hoists</span>
+                    <span>Custom Spans</span>
+                    <span>On-Site Commissioning</span>
+                </div>
+            </div>
+
+            <div class="about-overview__visual">
+                <img src="images/infra-installation.jpg"
+                    alt="Golden-yellow double girder EOT crane spanning an industrial plant">
+                <div class="about-overview__caption">
+                    <strong>Built for Indian Manufacturing</strong>
+                    <span>Ballabgarh, Faridabad &bull; Haryana</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         KEY HIGHLIGHTS STRIP
+    ===================================================== -->
+
+    <section class="about-stats" aria-label="Company highlights">
+        <div class="about-wrap about-stats__grid">
+            <div class="about-stat">
+                <strong>2025</strong>
+                <span>Incorporated</span>
+                <small>Registered Pvt. Ltd. company (05 August 2025)</small>
+            </div>
+            <div class="about-stat">
+                <strong>Faridabad</strong>
+                <span>Industrial Hub</span>
+                <small>Plot No. 4, Sohna Road, Ballabgarh, Haryana 121004</small>
+            </div>
+            <div class="about-stat">
+                <strong>IS 3177</strong>
+                <span>Design Basis</span>
+                <small>Aligned with IS 3177 &amp; IS 807 crane guidelines</small>
+            </div>
+            <div class="about-stat">
+                <strong>End-to-End</strong>
+                <span>Execution</span>
+                <small>Fabrication, machining, testing &amp; site erection</small>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         CORE EXPERTISE
+    ===================================================== -->
+
+    <section class="about-expertise" aria-labelledby="expertiseTitle">
+        <div class="about-wrap">
+            <div class="about-expertise__head">
+                <div>
+                    <span class="section-kicker">What we do</span>
+                    <h2 id="expertiseTitle">Core Capabilities</h2>
+                </div>
+                <p>Focused engineering across overhead lifting equipment, hoist drives and complete factory-bay installations.</p>
+            </div>
+
+            <div class="about-expertise__grid">
+                <article class="expertise-card">
+                    <div class="expertise-card__media">
+                        <img src="images/infra-installation.jpg" alt="Overhead EOT Crane Systems" loading="lazy">
+                    </div>
+                    <div class="expertise-card__body">
+                        <span class="expertise-card__num">01 / Bridge Cranes</span>
+                        <h3>Overhead EOT Cranes</h3>
+                        <p>Single girder and double girder electric overhead travelling cranes configured around your bay span, headroom and lifting duty.</p>
+                    </div>
+                </article>
+
+                <article class="expertise-card">
+                    <div class="expertise-card__media">
+                        <img src="images/prod-jib.jpg" alt="Electric Hoists and Jib Cranes" loading="lazy">
+                    </div>
+                    <div class="expertise-card__body">
+                        <span class="expertise-card__num">02 / Hoist &amp; Jib Units</span>
+                        <h3>Hoists, Jib &amp; Underslung Systems</h3>
+                        <p>Compact wire rope hoists, pillar-mounted jib cranes and ceiling-suspended underslung systems for efficient localized lifting.</p>
+                    </div>
+                </article>
+
+                <article class="expertise-card">
+                    <div class="expertise-card__media">
+                        <img src="images/infra-machining.jpg" alt="CNC machined crane wheels, drums and spares" loading="lazy">
+                    </div>
+                    <div class="expertise-card__body">
+                        <span class="expertise-card__num">03 / Drives &amp; Spares</span>
+                        <h3>Precision Spares &amp; Assemblies</h3>
+                        <p>Machined flanged wheels, grooved rope drums, forged hook blocks, end carriages, gearboxes and pendant/radio control panels.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         VALUES & VISION
+    ===================================================== -->
+
+    <section class="company-values" id="values" aria-labelledby="valuesTitle">
+        <div class="company-values__inner">
+            <div class="company-values__layout">
+                <div class="company-values__lead">
+                    <span class="section-kicker">What drives us</span>
+                    <h2 class="about-section__title" id="valuesTitle">Our Values</h2>
+                </div>
+                <div class="company-values__list">
+                    <article class="value-item">
+                        <span class="value-item__number">01</span>
+                        <div>
+                            <h3>Safety First Design</h3>
+                            <p>Structural margins, braking systems, limit switches and load blocks built for safe daily plant operation.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                    <article class="value-item">
+                        <span class="value-item__number">02</span>
+                        <div>
+                            <h3>Fit-to-Site Engineering</h3>
+                            <p>Every span, girder profile and hoist configuration is matched directly to your workshop dimensions and workflow.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                    <article class="value-item">
+                        <span class="value-item__number">03</span>
+                        <div>
+                            <h3>Built for Low Downtime</h3>
+                            <p>Quality steel fabrication, dependable electricals and accessible service parts keep operations moving.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                    <article class="value-item">
+                        <span class="value-item__number">04</span>
+                        <div>
+                            <h3>Clear Communication</h3>
+                            <p>Honest specifications, transparent timelines and responsive technical support from enquiry to commissioning.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                </div>
+            </div>
+
+            <div class="company-purpose">
+                <article class="vision-panel">
+                    <svg class="vision-panel__ring" viewBox="0 0 100 100" aria-hidden="true">
+                        <circle cx="50" cy="50" r="49.8" pathLength="1"></circle>
+                    </svg>
+                    <span class="section-kicker">Our vision</span>
+                    <h3>Be a trusted lifting-equipment partner for modern Indian industry.</h3>
+                    <p>We aim to earn long-term customer confidence through safe cranes, dependable quality and honest engineering.</p>
+                </article>
+                <article class="vision-panel vision-panel--mission">
+                    <svg class="vision-panel__ring" viewBox="0 0 100 100" aria-hidden="true">
+                        <circle cx="50" cy="50" r="49.8" pathLength="1"></circle>
+                    </svg>
+                    <span class="section-kicker">Our mission</span>
+                    <h3>Deliver rugged cranes engineered around real factory demands.</h3>
+                    <p>From fabrication floor to final handover, we focus on practical, durable lifting solutions that protect people and productivity.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         HOW WE WORK / PROCESS
+    ===================================================== -->
+
+    <section class="about-process" id="process" aria-labelledby="processTitle">
+        <div class="about-wrap">
+            <div class="about-process__head">
+                <span class="section-kicker">Workflow</span>
+                <h2 id="processTitle">How We Deliver Every Crane</h2>
+            </div>
+
+            <div class="about-process__grid">
+                <article class="process-step">
+                    <span class="process-step__num">01</span>
+                    <h3>Requirement &amp; Bay Study</h3>
+                    <p>Reviewing load capacity, span, lift height, runway rails, power supply and duty cycle for the right crane selection.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="process-step__num">02</span>
+                    <h3>Box-Girder Fabrication</h3>
+                    <p>Structural steel plate cutting, stiffener fit-up, controlled welding and surface preparation for rigid bridge strength.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="process-step__num">03</span>
+                    <h3>Machining &amp; Assembly</h3>
+                    <p>Integrating grooved wire rope drums, flanged crane wheels, gearboxes, motors, brakes and control panels.</p>
+                </article>
+
+                <article class="process-step">
+                    <span class="process-step__num">04</span>
+                    <h3>Load Testing &amp; Handover</h3>
+                    <p>Dimensional checks, electrical interlocks, safe-working-load verification and on-site commissioning support.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         LEADERSHIP & CORPORATE DETAILS
+    ===================================================== -->
+
+    <section class="about-corporate" id="corporate" aria-labelledby="corporateTitle">
+        <div class="about-wrap">
+            <span class="section-kicker">Transparency &amp; registration</span>
+            <h2 id="corporateTitle"
+                style="margin-top: 12px; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 700; text-transform: uppercase; line-height: 1.05;">
+                Leadership &amp; Company Profile
+            </h2>
+
+            <div class="about-corporate__grid">
+                <article class="corp-card">
+                    <span class="corp-card__kicker">Board of Directors</span>
+                    <h3>Guided by Hands-On Leadership</h3>
+                    <p style="margin-top: 10px; font-size: .9rem; color: #555; line-height: 1.7;">
+                        Sebrojtech Cranes Private Limited is led by its directors focused on reliable manufacturing,
+                        direct customer coordination and dependable delivery from Faridabad.
+                    </p>
+
+                    <div class="director-list">
+                        <div class="director-item">
+                            <div class="director-avatar" aria-hidden="true">SS</div>
+                            <div>
+                                <strong>Sugriv Singh</strong>
+                                <span>Director &bull; Sebrojtech Cranes Pvt. Ltd.</span>
+                            </div>
+                        </div>
+                        <div class="director-item">
+                            <div class="director-avatar" aria-hidden="true">NH</div>
+                            <div>
+                                <strong>Neha</strong>
+                                <span>Director &bull; Sebrojtech Cranes Pvt. Ltd.</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="corp-card corp-card--dark">
+                    <span class="corp-card__kicker">Statutory Information</span>
+                    <h3>Registered Entity Details</h3>
+                    <dl class="reg-table">
+                        <div class="reg-row">
+                            <dt>Legal Name</dt>
+                            <dd>Sebrojtech Cranes Private Limited</dd>
+                        </div>
+                        <div class="reg-row">
+                            <dt>CIN</dt>
+                            <dd>U29100HR2025PTC134825</dd>
+                        </div>
+                        <div class="reg-row">
+                            <dt>GSTIN</dt>
+                            <dd>06ABQCS9112D1Z9</dd>
+                        </div>
+                        <div class="reg-row">
+                            <dt>Incorporated</dt>
+                            <dd>05 August 2025</dd>
+                        </div>
+                        <div class="reg-row">
+                            <dt>Registered Office</dt>
+                            <dd>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</dd>
+                        </div>
+                        <div class="reg-row">
+                            <dt>Enquiry Line</dt>
+                            <dd><a href="tel:+918047671012">+91 80476 71012</a></dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         CTA BAND
+    ===================================================== -->
+
+    <section class="about-cta">
+        <div class="about-wrap about-cta__inner">
+            <div>
+                <h2>Planning an EOT crane for your plant?</h2>
+                <p>Share your required capacity, span, lift height and indoor or outdoor duty — our team will help you configure the right lifting solution.</p>
+            </div>
+            <div class="about-cta__actions">
+                <a href="tel:+918047671012" class="btn-dark">Call +91 80476 71012</a>
+                <a href="products.html" class="btn-outline-dark">Explore Products</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="site-footer" id="contact">
+        <div class="site-footer__inner">
+            <div class="site-footer__directory">
+                <nav class="site-footer__column" aria-label="Products links">
+                    <h2>Products</h2>
+                    <a href="product-single-girder.html">Single Girder EOT Cranes</a>
+                    <a href="product-double-girder.html">Double Girder EOT Cranes</a>
+                    <a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists</a>
+                    <a href="product-jib-crane.html">Industrial Jib Cranes</a>
+                    <a href="product-underslung.html">Underslung Crane Systems</a>
+                    <a href="product-spares.html">Crane Spares &amp; Assemblies</a>
+                </nav>
+
+                <nav class="site-footer__column" aria-label="Company links">
+                    <h2>Company</h2>
+                    <a href="about.html">About Sebroj</a>
+                    <a href="infrastructure.html">Infrastructure</a>
+                    <a href="values.html">Values &amp; Vision</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html#faq">FAQ</a>
+                </nav>
+
+                <nav class="site-footer__column" aria-label="Quality and standards">
+                    <h2>Quality &amp; Info</h2>
+                    <a href="quality.html">IS 3177 / IS 807 Standards</a>
+                    <a href="quality.html">Load &amp; Safety Testing</a>
+                    <a href="infrastructure.html">Fabrication &amp; Machining</a>
+                    <a href="tel:+918047671012">Request a Quote</a>
+                </nav>
+
+                <div class="site-footer__column site-footer__contact">
+                    <h2>Get in touch</h2>
+                    <address>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</address>
+                    <a href="tel:+918047671012">+91 80476 71012</a>
+                    <span class="site-footer__reg">
+                        <strong>GSTIN:</strong> 06ABQCS9112D1Z9<br>
+                        <strong>CIN:</strong> U29100HR2025PTC134825
+                    </span>
+                </div>
+            </div>
+
+            <div class="site-footer__signoff">
+                <div>
+                    <a class="site-footer__brand" href="index.html">Sebrojtech Cranes Private Limited</a>
+                    <p class="site-footer__outro">SEBROJ <br><span>TECH CRANES</span></p>
+                </div>
+            </div>
+
+            <div class="site-footer__bottom">
+                <div>
+                    <span>&copy; 2026 Sebrojtech Cranes Private Limited. All rights reserved.</span>
+                </div>
+                <a href="#">Back to top <span aria-hidden="true">&#8593;</span></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <dialog class="image-lightbox" id="imageLightbox" aria-label="Image preview">
+        <button class="image-lightbox__close" id="imageLightboxClose" type="button"
+            aria-label="Close image preview">&times;</button>
+        <figure>
+            <img id="imageLightboxPhoto" src="" alt="">
+            <figcaption id="imageLightboxCaption"></figcaption>
+        </figure>
+    </dialog>
+
+</body>
+
+</html>

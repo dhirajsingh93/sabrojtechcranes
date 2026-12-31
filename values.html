@@ -1,0 +1,216 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Values &amp; Vision | Sebroj Tech Cranes Pvt. Ltd.</title>
+    <meta name="description"
+        content="Discover the core values, safety-first engineering vision and industrial mission that guide Sebrojtech Cranes Private Limited in Faridabad.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="infra-2.css">
+    <link rel="stylesheet" href="infra.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="company.css">
+    <link rel="stylesheet" href="glass.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body class="about-page">
+    <header class="nav" id="nav">
+        <div class="scrim" id="scrim"></div>
+        <div class="nav__inner">
+            <a href="index.html" class="logo" aria-label="Sebroj Tech Cranes Home"><img src="logo.png" alt="Sebroj Tech Cranes Pvt. Ltd."></a>
+            <button class="search-trigger header-search-trigger" id="headerSearchTrigger" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg></button>
+            <button class="header-explore-trigger" id="headerExploreTrigger" type="button" aria-expanded="false" aria-controls="explorePanel">Explore Sebroj</button>
+            <a class="header-contact-trigger" href="contact.html#enquiry">Get a Quote</a>
+            <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu explorePanel"><span></span></button>
+            <ul class="menu" id="menu">
+                <li class="drawer-head"><button class="drawer-close" id="close" type="button" aria-label="Close menu">&times;</button></li>
+                <li><a class="link" href="index.html">Home</a></li>
+                <li><a class="link" href="about.html">About Us</a></li>
+                <li class="has-dd">
+                    <button class="link" type="button" aria-expanded="false" aria-controls="productsDropdown">Products <i class="chev"></i></button>
+                    <ul class="dd" id="productsDropdown">
+                        <li><a href="product-single-girder.html">Single Girder EOT Cranes<small>Compact, efficient overhead lifting</small></a></li>
+                        <li><a href="product-double-girder.html">Double Girder EOT Cranes<small>Heavy-duty industrial bridge cranes</small></a></li>
+                        <li><a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists<small>Precision vertical lifting units</small></a></li>
+                        <li><a href="product-jib-crane.html">Industrial Jib Cranes<small>Pillar-mounted workstation lifting</small></a></li>
+                        <li><a href="product-underslung.html">Underslung Crane Systems<small>Space-saving suspended runway cranes</small></a></li>
+                        <li><a href="product-spares.html">Crane Spares &amp; Assemblies<small>Wheels, drums, hooks &amp; drive kits</small></a></li>
+                    </ul>
+                </li>
+                <li class="has-dd">
+                    <button class="link is-current" type="button" aria-expanded="false" aria-controls="companyDropdown">Company <i class="chev"></i></button>
+                    <ul class="dd" id="companyDropdown">
+                        <li><a href="infrastructure.html">Infrastructure<small>Fabrication, machining &amp; testing</small></a></li>
+                        <li><a href="values.html">Values &amp; Vision<small>Our engineering principles</small></a></li>
+                        <li><a href="quality.html">Quality &amp; Standards<small>Compliance &amp; registrations</small></a></li>
+                    </ul>
+                </li>
+                <li><a class="link" href="gallery.html">Gallery</a></li>
+                <li><a class="link" href="contact.html">Contact</a></li>
+                <li><button class="cta" id="exploreTrigger" type="button">Explore Sebroj</button></li>
+                <li class="search-menu-item"><button class="search-trigger" id="searchTrigger" type="button" aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg><span class="search-label">Search</span></button></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="mega-panel" id="explorePanel" aria-hidden="true"><div class="mega-inner"><aside class="mega-tabs"><button class="mega-tab active" data-tab="tab-about" type="button">About</button></aside><div class="mega-content"><button class="mega-close" id="exploreClose" type="button" aria-label="Close">&times;</button><div class="mega-tab-content active" id="tab-about"></div></div></div></div>
+
+    <div class="search-panel" id="searchPanel"><div class="search-panel-inner"><div class="search-top"><div class="search-input-wrap"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l5 5"></path></svg><input type="search" id="siteSearch" placeholder="Search values, vision, safety..." autocomplete="off" aria-label="Search" aria-controls="searchResults"></div><button class="search-close" id="searchClose" type="button" aria-label="Close search">&times;</button></div><div class="search-section"><h3>COMPANY PAGES</h3><div class="popular-links"><a href="about.html"><strong>About Sebroj Tech</strong><span>Company overview &amp; leadership.</span></a><a href="infrastructure.html"><strong>Infrastructure</strong><span>Fabrication, machining &amp; testing.</span></a><a href="quality.html"><strong>Quality &amp; Standards</strong><span>IS 3177 guidelines &amp; registrations.</span></a><a href="products.html"><strong>Products Catalog</strong><span>Explore cranes &amp; hoists.</span></a></div></div><div class="search-section search-results-section" id="searchResultsSection" hidden><div class="search-results-heading"><h3>SEARCH RESULTS</h3><span id="searchResultCount" aria-live="polite"></span></div><div class="search-results" id="searchResults" role="list"></div><p class="search-results-empty" id="searchResultsEmpty" hidden>No matching results found.</p></div></div></div>
+
+    <!-- HERO -->
+    <section class="page-hero">
+        <img class="page-hero__img" src="images/infra-installation.jpg" alt="Industrial double girder overhead EOT crane spanning a clean modern factory">
+        <div class="page-hero__shade" aria-hidden="true"></div>
+        <div class="page-hero__inner">
+            <nav class="page-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a><span>/</span>
+                <a href="about.html">Company</a><span>/</span>
+                <span aria-current="page">Values &amp; Vision</span>
+            </nav>
+            <h1 class="page-hero__title">Built On Strength.<br>Guided By Safety.</h1>
+            <p class="page-hero__subtitle">
+                Every crane we deliver carries a direct responsibility to the people working beneath it.
+                Our principles shape every weld, brake check and engineering decision.
+            </p>
+        </div>
+    </section>
+
+    <!-- COMPANY SUBNAV -->
+    <nav class="company-subnav" aria-label="Company sections">
+        <div class="about-wrap company-subnav__inner">
+            <a href="about.html">About Us</a>
+            <a href="infrastructure.html">Infrastructure</a>
+            <a href="values.html" class="is-active" aria-current="page">Values &amp; Vision</a>
+            <a href="quality.html">Quality &amp; Standards</a>
+        </div>
+    </nav>
+
+    <!-- MANIFESTO -->
+    <section class="values-manifesto">
+        <div class="about-wrap">
+            <span class="section-kicker" style="color: var(--orange);">Our guiding belief</span>
+            <blockquote>
+                “Reliable lifting isn’t an upgrade — it is the <span>foundation of a safe, productive factory floor.</span>”
+            </blockquote>
+            <p>Sebrojtech Cranes Private Limited &bull; Faridabad</p>
+        </div>
+    </section>
+
+    <!-- VALUES & ANIMATED VISION / MISSION -->
+    <section class="company-values" aria-labelledby="valuesTitle">
+        <div class="company-values__inner">
+            <div class="company-values__layout">
+                <div class="company-values__lead">
+                    <span class="section-kicker">What stands behind every build</span>
+                    <h2 class="about-section__title" id="valuesTitle">Four Core Values</h2>
+                </div>
+                <div class="company-values__list">
+                    <article class="value-item">
+                        <span class="value-item__number">01</span>
+                        <div>
+                            <h3>Safety above everything</h3>
+                            <p>Every structure, brake system, limit switch and forged hook block is selected with reliable operational safety margins.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                    <article class="value-item">
+                        <span class="value-item__number">02</span>
+                        <div>
+                            <h3>Custom to your bay</h3>
+                            <p>Span, lifting height, capacity, duty class and controls are matched directly to your workshop layout and workflow.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                    <article class="value-item">
+                        <span class="value-item__number">03</span>
+                        <div>
+                            <h3>Honest engineering</h3>
+                            <p>Straightforward material specs, dependable motors and CNC-machined drives engineered for low-downtime service.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                    <article class="value-item">
+                        <span class="value-item__number">04</span>
+                        <div>
+                            <h3>End-to-end accountability</h3>
+                            <p>We stay involved from initial bay study and fabrication through erection, load testing and ongoing spares support.</p>
+                        </div>
+                        <span class="value-item__mark" aria-hidden="true">&#8599;</span>
+                    </article>
+                </div>
+            </div>
+
+            <div class="company-purpose">
+                <article class="vision-panel">
+                    <svg class="vision-panel__ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.8" pathLength="1"></circle></svg>
+                    <span class="section-kicker">Our vision</span>
+                    <h3>Become a trusted industrial crane partner for growing Indian manufacturing.</h3>
+                    <p>Earning long-term customer confidence through safe lifting systems, solid engineering and dependable support.</p>
+                </article>
+                <article class="vision-panel vision-panel--mission">
+                    <svg class="vision-panel__ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.8" pathLength="1"></circle></svg>
+                    <span class="section-kicker">Our mission</span>
+                    <h3>Engineer lifting systems that keep every factory floor moving safely.</h3>
+                    <p>Combining rugged fabrication, practical engineering and tailored hoist configurations for demanding industrial duty.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMITMENT PILLARS -->
+    <section class="values-commit" aria-labelledby="commitTitle">
+        <div class="about-wrap">
+            <div class="values-commit__head">
+                <span class="section-kicker">How we work with customers</span>
+                <h2 id="commitTitle">Our Commitment On Every Order</h2>
+            </div>
+            <div class="values-commit__grid">
+                <article class="commit-pillar">
+                    <span>01 / People &amp; Safety</span>
+                    <h3>Zero Compromise on Safe Lifting</h3>
+                    <p>From fail-safe brakes to travel limit cut-offs and proper wire rope guides, operator safety guides every design choice.</p>
+                </article>
+                <article class="commit-pillar">
+                    <span>02 / Transparency</span>
+                    <h3>Clear Specifications &amp; Guidance</h3>
+                    <p>No confusing jargon — we recommend the practical crane type your plant actually needs rather than over-selling unnecessary capacity.</p>
+                </article>
+                <article class="commit-pillar">
+                    <span>03 / Long-Term Value</span>
+                    <h3>Serviceability Built In</h3>
+                    <p>Accessible drums, standard industrial electricals and locally supported spares keep maintenance fast and predictable.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="about-cta">
+        <div class="about-wrap about-cta__inner">
+            <div><h2>Work With a Team That Values Safety</h2><p>Get in touch with Sebroj Tech Cranes for your next overhead lifting project.</p></div>
+            <div class="about-cta__actions"><a href="tel:+918047671012" class="btn-dark">Call +91 80476 71012</a><a href="quality.html" class="btn-outline-dark">Quality &amp; Standards</a></div>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="contact">
+        <div class="site-footer__inner">
+            <div class="site-footer__directory">
+                <nav class="site-footer__column" aria-label="Products links"><h2>Products</h2><a href="product-single-girder.html">Single Girder EOT Cranes</a><a href="product-double-girder.html">Double Girder EOT Cranes</a><a href="product-wire-rope-hoist.html">Electric Wire Rope Hoists</a><a href="product-jib-crane.html">Industrial Jib Cranes</a><a href="product-underslung.html">Underslung Crane Systems</a><a href="product-spares.html">Crane Spares &amp; Assemblies</a></nav>
+                <nav class="site-footer__column" aria-label="Company links"><h2>Company</h2><a href="about.html">About Sebroj</a><a href="infrastructure.html">Infrastructure</a><a href="values.html">Values &amp; Vision</a><a href="quality.html">Quality &amp; Standards</a><a href="gallery.html">Gallery</a></nav>
+                <nav class="site-footer__column" aria-label="Quality and standards"><h2>Quality &amp; Info</h2><a href="quality.html">IS 3177 / IS 807 Standards</a><a href="quality.html">Load &amp; Safety Testing</a><a href="infrastructure.html">Fabrication &amp; Machining</a><a href="tel:+918047671012">Request a Quote</a></nav>
+                <div class="site-footer__column site-footer__contact"><h2>Get in touch</h2><address>Plot No. 4, Nagar Chowk, Sohna Road, Ballabgarh, Faridabad, Haryana 121004, India</address><a href="tel:+918047671012">+91 80476 71012</a><span class="site-footer__reg"><strong>GSTIN:</strong> 06ABQCS9112D1Z9<br><strong>CIN:</strong> U29100HR2025PTC134825</span></div>
+            </div>
+            <div class="site-footer__signoff"><div><a class="site-footer__brand" href="index.html">Sebrojtech Cranes Private Limited</a><p class="site-footer__outro">SEBROJ <br><span>TECH CRANES</span></p></div></div>
+            <div class="site-footer__bottom"><div><span>&copy; 2026 Sebrojtech Cranes Private Limited. All rights reserved.</span></div><a href="#">Back to top <span aria-hidden="true">&#8593;</span></a></div>
+        </div>
+    </footer>
+
+    <dialog class="image-lightbox" id="imageLightbox" aria-label="Image preview"><button class="image-lightbox__close" id="imageLightboxClose" type="button" aria-label="Close image preview">&times;</button><figure><img id="imageLightboxPhoto" src="" alt=""><figcaption id="imageLightboxCaption"></figcaption></figure></dialog>
+</body>
+</html>
