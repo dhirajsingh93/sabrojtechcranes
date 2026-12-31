@@ -545,8 +545,8 @@ body.infra-page .infrastructure-panel__visual figcaption {
     }
 
     .burger {
-        width: 38px;
-        height: 38px;
+        width: 40px;
+        height: 44px;
     }
 
     .hero__dots {
@@ -837,6 +837,245 @@ body.infra-page .infrastructure-panel__visual figcaption {
     .fab-btn--wa::after {
         animation: none;
         display: none;
+    }
+}
+
+/* =====================================================
+   8. BULLETPROOF MOBILE & TABLET NAVBAR FIX (ALL 14 PAGES)
+===================================================== */
+
+/* Hide floating dock when mobile drawer or search panel is open */
+body.menu-open .fab-dock {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+}
+
+@media (max-width: 1100px) {
+    :root {
+        --nav-height: 76px;
+    }
+
+    .nav {
+        height: var(--nav-height);
+    }
+
+    .nav.open {
+        z-index: 1100;
+    }
+
+    .nav.scrolled::before {
+        inset: 0 !important;
+        border-radius: 0 !important;
+        border: 0 !important;
+        border-bottom: 2px solid var(--orange) !important;
+    }
+
+    .nav__inner,
+    .nav.scrolled .nav__inner {
+        position: relative;
+        z-index: 10 !important;
+        height: var(--nav-height) !important;
+        transform: none !important;
+        padding: 0 18px;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .logo {
+        order: 1;
+        flex-shrink: 0;
+    }
+
+    .logo img {
+        height: 54px !important;
+        max-height: 54px !important;
+        width: auto;
+        max-width: 140px;
+    }
+
+    .header-explore-trigger {
+        display: none !important;
+    }
+
+    .header-search-trigger {
+        order: 2;
+        margin-left: auto !important;
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+    }
+
+    .header-contact-trigger {
+        order: 3;
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        min-height: 38px;
+        padding: 0 16px;
+        margin-right: 0 !important;
+        font-size: .72rem;
+        line-height: 1;
+        white-space: nowrap;
+    }
+
+    .burger {
+        order: 4;
+        display: block !important;
+        flex-shrink: 0;
+        width: 44px;
+        height: 44px;
+    }
+
+    /* Full-height crisp mobile slide-out drawer */
+    /* Keep .scrim BELOW .nav__inner (z-index: 10) so drawer links are NEVER blocked */
+    .scrim {
+        position: fixed;
+        inset: 0;
+        z-index: 5 !important;
+        background: rgba(10, 10, 10, .58);
+        -webkit-backdrop-filter: blur(4px);
+        backdrop-filter: blur(4px);
+    }
+
+    .menu {
+        position: fixed !important;
+        top: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        left: auto !important;
+        z-index: 20 !important;
+        width: min(340px, 86vw) !important;
+        height: 100vh !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+        margin: 0 !important;
+        padding: 0 0 36px !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+        background: rgba(255, 255, 255, .97) !important;
+        -webkit-backdrop-filter: blur(22px) saturate(160%);
+        backdrop-filter: blur(22px) saturate(160%);
+        box-shadow: -20px 0 48px rgba(0, 0, 0, .28) !important;
+    }
+
+    .menu > li.drawer-head {
+        display: flex !important;
+        align-items: center;
+        justify-content: flex-end;
+        height: var(--nav-height) !important;
+        padding: 0 18px;
+        border-bottom: 1px solid #e6e4de;
+        position: sticky;
+        top: 0;
+        background: rgba(255, 255, 255, .98);
+        z-index: 2;
+    }
+
+    .menu > li > .link {
+        padding: 16px 22px;
+        font-size: .92rem;
+    }
+
+    .menu .dd {
+        position: static !important;
+        transform: none !important;
+        width: 100% !important;
+        max-height: none !important;
+        box-shadow: none !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        background: #f6f4ef !important;
+        padding: 6px 0 !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    .menu .has-dd:not(.open) > .dd {
+        display: none !important;
+    }
+
+    .menu .has-dd.open > .dd {
+        display: block !important;
+    }
+
+    .menu .dd > li > a {
+        padding: 12px 26px 12px 30px;
+        font-size: .86rem;
+        display: block;
+    }
+
+    .menu .dd > li > a small {
+        display: block;
+        margin-top: 2px;
+        font-size: .72rem;
+        color: #666666;
+    }
+
+    .menu > li:has(.cta),
+    .menu > li.search-menu-item {
+        display: none !important;
+    }
+
+    .search-panel {
+        top: var(--nav-height) !important;
+        max-height: calc(100dvh - var(--nav-height)) !important;
+        overflow-y: auto;
+        z-index: 1080 !important;
+    }
+}
+
+@media (max-width: 560px) {
+    :root {
+        --nav-height: 68px;
+    }
+
+    .nav__inner,
+    .nav.scrolled .nav__inner {
+        padding: 0 12px;
+        gap: 6px;
+    }
+
+    .logo img {
+        height: 46px !important;
+        max-height: 46px !important;
+        max-width: 112px;
+    }
+
+    .header-search-trigger {
+        width: 36px;
+        height: 36px;
+    }
+
+    .header-search-trigger svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .header-contact-trigger {
+        min-height: 36px;
+        padding: 0 12px;
+        font-size: .66rem;
+    }
+
+    .burger {
+        width: 40px;
+        height: 44px;
+    }
+}
+
+@media (max-width: 375px) {
+    .logo img {
+        height: 40px !important;
+        max-height: 40px !important;
+        max-width: 96px;
+    }
+
+    .header-contact-trigger {
+        min-height: 34px;
+        padding: 0 10px;
+        font-size: .62rem;
     }
 }
 

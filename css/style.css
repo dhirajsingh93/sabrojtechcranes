@@ -427,20 +427,21 @@ ul {
     place-items: center;
     flex: none;
 
-    width: 46px;
-    height: 46px;
+    width: 44px;
+    height: 44px;
 
     position: relative;
 
-    border: 0px solid #dedede;
-    background: #fff;
+    border: 1px solid rgba(24, 24, 24, .12);
+    border-radius: 10px;
+    background: rgba(24, 24, 24, .05);
 
     transition: border-color .25s ease, background .25s ease;
 }
 
 .burger:hover {
     border-color: var(--orange);
-    background: #fafafa;
+    background: rgba(253, 174, 5, .16);
 }
 
 .burger span,
